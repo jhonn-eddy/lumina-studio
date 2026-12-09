@@ -1,4 +1,266 @@
-YªçŠx-®éÜj×¢ëiºÚ+Š§j[h‘éÜ¢éíçÍûN‹Z–‹­¦ëeŠw¬Õ¥µÁ½ÉĞìÕÍ•™™•Ğ°ÕÍ•MÑ…Ñ”ô™É½´€É•…Ğœ)¥µÁ½ÉĞìÁ…­…•Ì…Ì™…±±‰…­A…­…•Ìô™É½´€œ¸¸½‘…Ñ„½Í¥Ñ•½¹Ñ•¹Ğ¹©Ìœ)¥µÁ½ÉĞì¥ÍMÕÁ…‰…Í•½¹™¥ÕÉ•°ÍÕÁ…‰…Í”ô™É½´€œ¸¸½±¥ˆ½ÍÕÁ…‰…Í”¹©Ìœ)¥µÁ½ÉĞì(€É•…Ñ•M•ÍÍ¥½¹I•ÅÕ•ÍĞ°(€•Ñ±¥•¹ÑAÉ½™¥±”°(€•ÑÕÉÉ•¹ÑUÍ•È°(€•ÑA…­…•Ì°(€•ÑA…­…•	åM±Õœ°(€•ÑM•ÍÍ¥½¹I•ÅÕ•ÍÑÌ°(€Í•ÑM•ÍÍ¥½¹I•ÅÕ•ÍÑMÑ…ÑÕÌ°(€ÕÁ‘…Ñ•5åM•ÍÍ¥½¹I•ÅÕ•ÍĞ°)ô™É½´€œ¸¸½±¥ˆ½ÍÕÁ…‰…Í•…Ñ„¹©Ìœ()½¹ÍĞÍÑ…ÑÕÍ1…‰•±Ì€ôìÁ•¹‘¥¹œè€A•¹‘¥•¹Ñ”œ°½¹™¥Éµ•è€½¹™¥Éµ…‘„œ°…¹•±±•è€…¹•±…‘„œô)½¹ÍĞMM}IQUI9}I=UQ}-d€ô€±Õµ¥¹„µ…ÕÑ µÉ•ÑÕÉ¸µÉ½ÕÑ”œ()™Õ¹Ñ¥½¸¡Õµ…¹…Ñ”¡Ù…±Õ”¤ì(€¥˜€ …Ù…±Õ”¤É•ÑÕÉ¸€•¡„¹¼‘¥ÍÁ½¹¥‰±”œ(€É•ÑÕÉ¸¹•Ü%¹Ñ°¹…Ñ•Q¥µ•½Éµ…Ğ •Ìµ	<œ°ì‘…Ñ•MÑå±”è€±½¹œœ°Ñ¥µ•i½¹”è€UQœô¤¹™½Éµ…Ğ¡¹•Ü…Ñ”¡€‘íÙ…±Õ”¹Í±¥” À°€ÄÀ¥õPÄÈèÀÀèÀÁi€¤¤)ô()™Õ¹Ñ¥½¸Ñ½‘…å1½…° ¤ì(€½¹ÍĞÑ½‘…ä€ô¹•Ü…Ñ” ¤(€É•ÑÕÉ¸€‘íÑ½‘…ä¹•ÑÕ±±e•…È ¥ô´‘íMÑÉ¥¹œ¡Ñ½‘…ä¹•Ñ5½¹Ñ  ¤€¬€Ä¤¹Á…‘MÑ…ÉĞ È°€œÀœ¥ô´‘íMÑÉ¥¹œ¡Ñ½‘…ä¹•Ñ…Ñ” ¤¤¹Á…‘MÑ…ÉĞ È°€œÀœ¥õ€)ô()™Õ¹Ñ¥½¸½Á•¹•ÍÍ½ÉÕÉÉ•¹ÑI½ÕÑ” ¤ì(€İ¥¹‘½Ü¹Í•ÍÍ¥½¹MÑ½É…”¹Í•Ñ%Ñ•´¡MM}IQUI9}I=UQ}-d°İ¥¹‘½Ü¹±½…Ñ¥½¸¹¡…Í ¤(€İ¥¹‘½Ü¹±½…Ñ¥½¸¹¡…Í €ô€œŒ½…•‘•Èœ)ô()™Õ¹Ñ¥½¸I•ÅÕ•ÍÑ…É¡ìÉ•ÅÕ•ÍĞ°ÍÑ…™˜°…¹5…¹…”°½¹MÑ…ÑÕÍ¡…¹”°½¹UÁ‘…Ñ”°‰ÕÍå%ô¤ì(€½¹ÍĞm•‘¥Ñ¥¹œ°Í•Ñ‘¥Ñ¥¹t€ôÕÍ•MÑ…Ñ”¡™…±Í”¤(€½¹ÍĞm•‘¥ÑÉÉ½È°Í•Ñ‘¥ÑÉÉ½Ét€ôÕÍ•MÑ…Ñ” œœ¤(€½¹ÍĞm™½É´°Í•Ñ½Éµt€ôÕÍ•MÑ…Ñ”¡ì‘…Ñ”èÉ•ÅÕ•ÍĞ¹‘…Ñ”°ÑåÁ”èÉ•ÅÕ•ÍĞ¹ÑåÁ”€üü€œœ°Á¡½¹”èÉ•ÅÕ•ÍĞ¹Á¡½¹”€üü€œœ°µ•ÍÍ…”èÉ•ÅÕ•ÍĞ¹µ•ÍÍ…”€üü€œœô¤(€½¹ÍĞÍ•±•Ñ•‘A…­…”€ô™…±±‰…­A…­…•Ì¹™¥¹ ¡¥Ñ•´¤€ôø¥Ñ•´¹Í±Õœ€ôôôÉ•ÅÕ•ÍĞ¹Á…­…•M±Õœ¤(€½¹ÍĞÍÑ…ÑÕÌ€ôÍÑ…ÑÕÍ1…‰•±ÍmÉ•ÅÕ•ÍĞ¹ÍÑ…ÑÕÍt€üüÉ•ÅÕ•ÍĞ¹ÍÑ…ÑÕÌ((€½¹ÍĞÍ…Ù•¡…¹•Ì€ô…Íå¹Œ€¡•Ù•¹Ğ¤€ôøì(€€€•Ù•¹Ğ¹ÁÉ•Ù•¹Ñ•™…Õ±Ğ ¤(€€€Í•Ñ‘¥ÑÉÉ½È œœ¤(€€€ÑÉäì(€€€€€…İ…¥Ğ½¹UÁ‘…Ñ”¡É•ÅÕ•ÍĞ°™½É´¤(€€€€€Í•Ñ‘¥Ñ¥¹œ¡™…±Í”¤(€€€ô…Ñ €¡•ÉÉ½È¤ì(€€€€€Í•Ñ‘¥ÑÉÉ½È¡•ÉÉ½È¹µ•ÍÍ…”ñğ€9¼Í”ÁÕ‘¼…ÑÕ…±¥é…È±„Í½±¥¥ÑÕ¸œ¤(€€€ô(€ô((€É•ÑÕÉ¸€ (€€€€ñ…ÉÑ¥±”±…ÍÍ9…µ”ô‰É•ÅÕ•ÍĞµ…Éˆø(€€€€€€ñ‘¥Ø±…ÍÍ9…µ”ô‰É•ÅÕ•ÍĞµ…É‘}}¡•…‘¥¹œˆø(€€€€€€€€ñ‘¥ØøñÀ±…ÍÍ9…µ”ô‰•å•‰É½ÜˆùM=1%%QUíMÑÉ¥¹œ¡É•ÅÕ•ÍĞ¹¥€üü€œœ¤¹Í±¥” À°€à¥ôğ½Àøñ ÌùíÉ•ÅÕ•ÍĞ¹Á…­…•9…µ”€üüÍ•±•Ñ•‘A…­…”ü¹¹…µ”€üü€A…ÅÕ•Ñ”½¹ÍÕ±Ñ…‘¼ôğ½ Ìøğ½‘¥Øø(€€€€€€€€ñÍÁ…¸±…ÍÍ9…µ”õíÉ•ÅÕ•ÍĞµÍÑ…ÑÕÌÉ•ÅÕ•ÍĞµÍÑ…ÑÕÌ´´‘íÉ•ÅÕ•ÍĞ¹ÍÑ…ÑÕÍõôùíÍÑ…ÑÕÍôğ½ÍÁ…¸ø(€€€€€€ğ½‘¥Øø(€€€€€€ñÀù•¡„Í½±¥¥Ñ…‘„è€ñÍÑÉ½¹œùí¡Õµ…¹…Ñ”¡É•ÅÕ•ÍĞ¹‘…Ñ”¥ôğ½ÍÑÉ½¹œøğ½Àø(€€€€€íÍÑ…™˜€˜˜€ñÀù±¥•¹Ñ”è€ñÍÑÉ½¹œùíÉ•ÅÕ•ÍĞ¹¹…µ•ôğ½ÍÑÉ½¹œøƒ
-ÜíÉ•ÅÕ•ÍĞ¹•µ…¥±õíÉ•ÅÕ•ÍĞ¹Á¡½¹”€ü€ƒ
-Ü€‘íÉ•ÅÕ•ÍĞ¹Á¡½¹•õ€€è€œôğ½Àùô(€€€€€íÉ•ÅÕ•ÍĞ¹ÑåÁ”€˜˜€ñÀùQ¥Á¼èíÉ•ÅÕ•ÍĞ¹ÑåÁ•ôğ½Àùô(€€€€€íÉ•ÅÕ•ÍĞ¹µ•ÍÍ…”€˜˜€ñÀ±…ÍÍ9…µ”ô‰É•ÅÕ•ÍĞµ…É‘}}µ•ÍÍ…”ˆùíÉ•ÅÕ•ÍĞ¹µ•ÍÍ…•ôğ½Àùô(€€€€€íÉ•ÅÕ•ÍĞ¹É•…Ñ•‘Ğ€˜˜€ñÀ±…ÍÍ9…µ”ô‰É•ÅÕ•ÍĞµ…É‘}}µ•Ñ„ˆùI•¥‰¥‘„í¡Õµ…¹…Ñ”¡É•ÅÕ•ÍĞ¹É•…Ñ•‘Ğ¥ôğ½Àùô((€€€€€ì…ÍÑ…™˜€˜˜É•ÅÕ•ÍĞ¹ÍÑ…ÑÕÌ€ôôô€Á•¹‘¥¹œœ€˜˜€…•‘¥Ñ¥¹œ€˜˜€ (€€€€€€€€ñ‘¥Ø±…ÍÍ9…µ”ô‰É•ÅÕ•ÍĞµ…É‘}}…Ñ¥½¹Ìˆøñ‰ÕÑÑ½¸±…ÍÍ9…µ”ô‰‰ÕÑÑ½¸‰ÕÑÑ½¸´µ½ÕÑ±¥¹”ˆ½¹±¥¬õì ¤€ôøÍ•Ñ‘¥Ñ¥¹œ¡ÑÉÕ”¥ôÑåÁ”ô‰‰ÕÑÑ½¸ˆù½ÉÉ•¥ÈÍ½±¥¥ÑÕğ½‰ÕÑÑ½¸øğ½‘¥Øø(€€€€€€¥ô(€€€€€í•‘¥Ñ¥¹œ€˜˜€ (€€€€€€€€ñ™½É´±…ÍÍ9…µ”ô‰É•ÅÕ•ÍĞµ•‘¥Ğµ™½É´ˆ½¹MÕ‰µ¥ĞõíÍ…Ù•¡…¹•Íôø(€€€€€€€€€í•‘¥ÑÉÉ½È€˜˜€ñÀ±…ÍÍ9…µ”ô‰‘•µ¼µ¹½Ñ¥”ˆÉ½±”ô‰…±•ÉĞˆùí•‘¥ÑÉÉ½Éôğ½Àùô(€€€€€€€€€€ñ‘¥Ø±…ÍÍ9…µ”ô‰™½É´µ™¥•±ˆøñ±…‰•°¡Ñµ±½ÈõíÉ•ÅÕ•ÍĞµ‘…Ñ”´‘íÉ•ÅÕ•ÍĞ¹¥‘õôù•¡„‘”¥¹Ñ•Ë¥Ì€¨ğ½±…‰•°øñ¥¹ÁÕĞ¥õíÉ•ÅÕ•ÍĞµ‘…Ñ”´‘íÉ•ÅÕ•ÍĞ¹¥‘õôµ¥¸õíÑ½‘…å1½…° ¥ô½¹¡…¹”õì¡•Ù•¹Ğ¤€ôøÍ•Ñ½É´ ¡ÕÉÉ•¹Ğ¤€ôø€¡ì€¸¸¹ÕÉÉ•¹Ğ°‘…Ñ”è•Ù•¹Ğ¹Ñ…É•Ğ¹Ù…±Õ”ô¤¥ôÉ•ÅÕ¥É•ÑåÁ”ô‰‘…Ñ”ˆÙ…±Õ”õí™½É´¹‘…Ñ•ô€¼øğ½‘¥Øø(€€€€€€€€€€ñ‘¥Ø±…ÍÍ9…µ”ô‰™½É´µ™¥•±ˆøñ±…‰•°¡Ñµ±½ÈõíÉ•ÅÕ•ÍĞµÑåÁ”´‘íÉ•ÅÕ•ÍĞ¹¥‘õôùQ¥Á¼‘”Í•Í§Í¸ğ½±…‰•°øñÍ•±•Ğ¥õíÉ•ÅÕ•ÍĞµÑåÁ”´‘íÉ•ÅÕ•ÍĞ¹¥‘õô½¹¡…¹”õì¡•Ù•¹Ğ¤€ôøÍ•Ñ½É´ ¡ÕÉÉ•¹Ğ¤€ôø€¡ì€¸¸¹ÕÉÉ•¹Ğ°ÑåÁ”è•Ù•¹Ğ¹Ñ…É•Ğ¹Ù…±Õ”ô¤¥ôÙ…±Õ”õí™½É´¹ÑåÁ•ôøñ½ÁÑ¥½¸Ù…±Õ”ôˆˆùM•±•¥½¹„Õ¹„½Á§Í¸ğ½½ÁÑ¥½¸øñ½ÁÑ¥½¸ù	½‘„ğ½½ÁÑ¥½¸øñ½ÁÑ¥½¸ùI•ÑÉ…Ñ¼ğ½½ÁÑ¥½¸øñ½ÁÑ¥½¸ùÙ•¹Ñ¼ğ½½ÁÑ¥½¸øñ½ÁÑ¥½¸ùAÉ½å•Ñ¼•‘¥Ñ½É¥…°ğ½½ÁÑ¥½¸øñ½ÁÑ¥½¸ù=ÑÉ¼ğ½½ÁÑ¥½¸øğ½Í•±•Ğøğ½‘¥Øø(€€€€€€€€€€ñ‘¥Ø±…ÍÍ9…µ”ô‰™½É´µ™¥•±ˆøñ±…‰•°¡Ñµ±½ÈõíÉ•ÅÕ•ÍĞµÁ¡½¹”´‘íÉ•ÅÕ•ÍĞ¹¥‘õôùQ•³¥™½¹¼ğ½±…‰•°øñ¥¹ÁÕĞ¥õíÉ•ÅÕ•ÍĞµÁ¡½¹”´‘íÉ•ÅÕ•ÍĞ¹¥‘õôµ…á1•¹Ñ ôˆÌÀˆ½¹¡…¹”õì¡•Ù•¹Ğ¤€ôøÍ•Ñ½É´ ¡ÕÉÉ•¹Ğ¤€ôø€¡ì€¸¸¹ÕÉÉ•¹Ğ°Á¡½¹”è•Ù•¹Ğ¹Ñ…É•Ğ¹Ù…±Õ”ô¤¥ôÑåÁ”ô‰Ñ•°ˆÙ…±Õ”õí™½É´¹Á¡½¹•ô€¼øğ½‘¥Øø(€€€€€€€€€€ñ‘¥Ø±…ÍÍ9…µ”ô‰™½É´µ™¥•±ˆøñ±…‰•°¡Ñµ±½ÈõíÉ•ÅÕ•ÍĞµµ•ÍÍ…”´‘íÉ•ÅÕ•ÍĞ¹¥‘õôù5•¹Í…©”€¨ğ½±…‰•°øñÑ•áÑ…É•„¥õíÉ•ÅÕ•ÍĞµµ•ÍÍ…”´‘íÉ•ÅÕ•ÍĞ¹¥‘õôµ…á1•¹Ñ ôˆÄÈÀÀˆ½¹¡…¹”õì¡•Ù•¹Ğ¤€ôøÍ•Ñ½É´ ¡ÕÉÉ•¹Ğ¤€ôø€¡ì€¸¸¹ÕÉÉ•¹Ğ°µ•ÍÍ…”è•Ù•¹Ğ¹Ñ…É•Ğ¹Ù…±Õ”ô¤¥ôÉ•ÅÕ¥É•É½İÌôˆĞˆÙ…±Õ”õí™½É´¹µ•ÍÍ…•ô€¼øğ½‘¥Øø(€€€€€€€€€€ñ‘¥Ø±…ÍÍ9…µ”ô‰É•ÅÕ•ÍĞµ…É‘}}…Ñ¥½¹Ìˆøñ‰ÕÑÑ½¸±…ÍÍ9…µ”ô‰‰ÕÑÑ½¸‰ÕÑÑ½¸´µ‘…É¬ˆ‘¥Í…‰±•õí‰ÕÍå%€ôôôÉ•ÅÕ•ÍĞ¹¥‘ôÑåÁ”ô‰ÍÕ‰µ¥Ğˆùí‰ÕÍå%€ôôôÉ•ÅÕ•ÍĞ¹¥€ü€Õ…É‘…¹‘¿Š˜œ€è€Õ…É‘…È…µ‰¥½Ìôğ½‰ÕÑÑ½¸øñ‰ÕÑÑ½¸±…ÍÍ9…µ”ô‰‰ÕÑÑ½¸‰ÕÑÑ½¸´µ½ÕÑ±¥¹”ˆ½¹±¥¬õì ¤€ôøìÍ•Ñ‘¥Ñ¥¹œ¡™…±Í”¤ìÍ•Ñ‘¥ÑÉÉ½È œœ¤õôÑåÁ”ô‰‰ÕÑÑ½¸ˆù…¹•±…Èğ½‰ÕÑÑ½¸øğ½‘¥Øø(€€€€€€€€ğ½™½É´ø(€€€€€€¥ô(€€€€€íÍÑ…™˜€˜˜…¹5…¹…”€˜˜É•ÅÕ•ÍĞ¹ÍÑ…ÑÕÌ€ôôô€Á•¹‘¥¹œœ€˜˜€ñ‘¥Ø±…ÍÍ9…µ”ô‰É•ÅÕ•ÍĞµ…É‘}}…Ñ¥½¹Ìˆøñ‰ÕÑÑ½¸±…ÍÍ9…µ”ô‰‰ÕÑÑ½¸‰ÕÑÑ½¸´µ‘…É¬ˆ‘¥Í…‰±•õí‰ÕÍå%€ôôôÉ•ÅÕ•ÍĞ¹¥‘ô½¹±¥¬õì ¤€ôø½¹MÑ…ÑÕÍ¡…¹”¡É•ÅÕ•ÍĞ°€½¹™¥Éµ•œ¥ôÑåÁ”ô‰‰ÕÑÑ½¸ˆù½¹™¥Éµ…Èğ½‰ÕÑÑ½¸øñ‰ÕÑÑ½¸±…ÍÍ9…µ”ô‰‰ÕÑÑ½¸‰ÕÑÑ½¸´µ½ÕÑ±¥¹”ˆ‘¥Í…‰±•õí‰ÕÍå%€ôôôÉ•ÅÕ•ÍĞ¹¥‘ô½¹±¥¬õì ¤€ôø½¹MÑ…ÑÕÍ¡…¹”¡É•ÅÕ•ÍĞ°€…¹•±±•œ¥ôÑåÁ”ô‰‰ÕÑÑ½¸ˆù…¹•±…Èğ½‰ÕÑÑ½¸øğ½‘¥Øùô(€€€€ğ½…ÉÑ¥±”ø(€€¤)ô()™Õ¹Ñ¥½¸I•ÅÕ•ÍÑÍA…”¡ìÍÑ…™˜€ô™…±Í”ô¤ì(€½¹ÍĞmÉ•ÅÕ•ÍÑÌ°Í•ÑI•ÅÕ•ÍÑÍt€ôÕÍ•MÑ…Ñ”¡mt¤(€½¹ÍĞmÕÍ•È°Í•ÑUÍ•Ét€ôÕÍ•MÑ…Ñ”¡¹Õ±°¤(€½¹ÍĞm•ÉÉ½È°Í•ÑÉÉ½Ét€ôÕÍ•MÑ…Ñ” œœ¤(€½¹ÍĞm±½…‘¥¹œ°Í•Ñ1½…‘¥¹t€ôÕÍ•MÑ…Ñ”¡ÑÉÕ”¤(€½¹ÍĞm‰ÕÍå%°Í•Ñ	ÕÍå%‘t€ôÕÍ•MÑ…Ñ”¡¹Õ±°¤(€½¹ÍĞÁ•Éµ¥ÍÍ¥½¹Ì€ôÕÍ•Èü¹…ÁÁ}µ•Ñ…‘…Ñ„ü¹±Õµ¥¹…}Á•Éµ¥ÍÍ¥½¹Ì€üümt(€½¹ÍĞ…¹I•…€ô€…ÍÑ…™˜ñğÁ•Éµ¥ÍÍ¥½¹Ì¹¥¹±Õ‘•Ì É•ÅÕ•ÍÑÌéÉ•…œ¤(€½¹ÍĞ…¹5…¹…”€ôÍÑ…™˜€˜˜Á•Éµ¥ÍÍ¥½¹Ì¹¥¹±Õ‘•Ì É•ÅÕ•ÍÑÌéµ…¹…”œ¤((€½¹ÍĞ±½…‘I•ÅÕ•ÍÑÌ€ô…Íå¹Œ€ ¤€ôøì(€€€Í•Ñ1½…‘¥¹œ¡ÑÉÕ”¤ìÍ•ÑÉÉ½È œœ¤(€€€ÑÉäì(€€€€€½¹ÍĞÕÉÉ•¹ÑUÍ•È€ô…İ…¥Ğ•ÑÕÉÉ•¹ÑUÍ•È ¤(€€€€€Í•ÑUÍ•È¡ÕÉÉ•¹ÑUÍ•È¤(€€€€€¥˜€ …ÕÉÉ•¹ÑUÍ•Èü¹•µ…¥±}½¹™¥Éµ•‘}…Ğ¤ì(€€€€€€€Í•ÑI•ÅÕ•ÍÑÌ¡mt¤(€€€€€€€É•ÑÕÉ¸(€€€€€ô(€€€€€¥˜€¡ÍÑ…™˜€˜˜€…ÕÉÉ•¹ÑUÍ•È¹…ÁÁ}µ•Ñ…‘…Ñ„ü¹±Õµ¥¹…}Á•Éµ¥ÍÍ¥½¹Ìü¹¥¹±Õ‘•Ì É•ÅÕ•ÍÑÌéÉ•…œ¤¤ì(€€€€€€€Í•ÑI•ÅÕ•ÍÑÌ¡mt¤(€€€€€€€É•ÑÕÉ¸(€€€€€ô(€€€€€Í•ÑI•ÅÕ•ÍÑÌ¡…İ…¥Ğ•ÑM•ÍÍ¥½¹I•ÅÕ•ÍÑÌ ¤¤(€€€ô…Ñ €¡•ÉÈ¤ì(€€€€€Í•ÑÉÉ½È¡•ÉÈ¹µ•ÍÍ…”ñğ€9¼Í”ÁÕ‘¼…É…È•°¡¥ÍÑ½É¥…°‘•Í‘”MÕÁ…‰…Í”¸œ¤(€€€ô™¥¹…±±äì(€€€€€Í•Ñ1½…‘¥¹œ¡™…±Í”¤(€€€ô(€ô((€ÕÍ•™™•Ğ  ¤€ôøì(€€€¥˜€ …¥ÍMÕÁ…‰…Í•½¹™¥ÕÉ•¤ìÍ•Ñ1½…‘¥¹œ¡™…±Í”¤ìÉ•ÑÕÉ¸Õ¹‘•™¥¹•ô(€€€±•Ğ…Ñ¥Ù”€ôÑÉÕ”(€€€½¹ÍĞ±½…€ô…Íå¹Œ€ ¤€ôøì(€€€€€ÑÉäì(€€€€€€€½¹ÍĞÕÉÉ•¹ÑUÍ•È€ô…İ…¥Ğ•ÑÕÉÉ•¹ÑUÍ•È ¤(€€€€€€€¥˜€ ……Ñ¥Ù”¤É•ÑÕÉ¸(€€€€€€€Í•ÑUÍ•È¡ÕÉÉ•¹ÑUÍ•È¤(€€€€€€€¥˜€ …ÕÉÉ•¹ÑUÍ•Èü¹•µ…¥±}½¹™¥Éµ•‘}…Ğ¤É•ÑÕÉ¸(€€€€€€€¥˜€¡ÍÑ…™˜€˜˜€…ÕÉÉ•¹ÑUÍ•È¹…ÁÁ}µ•Ñ…‘…Ñ„ü¹±Õµ¥¹…}Á•Éµ¥ÍÍ¥½¹Ìü¹¥¹±Õ‘•Ì É•ÅÕ•ÍÑÌéÉ•…œ¤¤É•ÑÕÉ¸(€€€€€€€½¹ÍĞÉ½İÌ€ô…İ…¥Ğ•ÑM•ÍÍ¥½¹I•ÅÕ•ÍÑÌ ¤(€€€€€€€¥˜€¡…Ñ¥Ù”¤Í•ÑI•ÅÕ•ÍÑÌ¡É½İÌ¤(€€€€€ô…Ñ €¡•ÉÈ¤ì(€€€€€€€¥˜€¡…Ñ¥Ù”€˜˜€…MÑÉ¥¹œ¡•ÉÈ¹µ•ÍÍ…”¤¹¥¹±Õ‘•Ì ÕÑ Í•ÍÍ¥½¸µ¥ÍÍ¥¹œœ¤¤Í•ÑÉÉ½È¡•ÉÈ¹µ•ÍÍ…”ñğ€9¼Í”ÁÕ‘¼…É…È•°¡¥ÍÑ½É¥…°‘•Í‘”MÕÁ…‰…Í”¸œ¤(€€€€€ô™¥¹…±±äì(€€€€€€€¥˜€¡…Ñ¥Ù”¤Í•Ñ1½…‘¥¹œ¡™…±Í”¤(€€€€€ô(€€€ô(€€€Ù½¥±½… ¤(€€€É•ÑÕÉ¸€ ¤€ôøì…Ñ¥Ù”€ô™…±Í”ô(€ô°mÍÑ…™™t¤((€½¹ÍĞ¡…¹•MÑ…ÑÕÌ€ô…Íå¹Œ€¡É•ÅÕ•ÍĞ°ÍÑ…ÑÕÌ¤€ôøì(€€€Í•Ñ	ÕÍå%¡É•ÅÕ•ÍĞ¹¥¤ìÍ•ÑÉÉ½È œœ¤(€€€ÑÉäì(€€€€€…İ…¥ĞÍ•ÑM•ÍÍ¥½¹I•ÅÕ•ÍÑMÑ…ÑÕÌ¡É•ÅÕ•ÍĞ¹¥°ÍÑ…ÑÕÌ¤(€€€€€…İ…¥Ğ±½…‘I•ÅÕ•ÍÑÌ ¤(€€€ô…Ñ €¡•ÉÈ¤ìÍ•ÑÉÉ½È¡•ÉÈ¹µ•ÍÍ…”ñğ€9¼Í”ÁÕ‘¼…µ‰¥…È•°•ÍÑ…‘¼¸œ¤ô™¥¹…±±äìÍ•Ñ	ÕÍå%¡¹Õ±°¤ô(€ô((€½¹ÍĞÕÁ‘…Ñ•I•ÅÕ•ÍĞ€ô…Íå¹Œ€¡É•ÅÕ•ÍĞ°¡…¹•Ì¤€ôøì(€€€Í•Ñ	ÕÍå%¡É•ÅÕ•ÍĞ¹¥¤ìÍ•ÑËÍû¶‰ËkºwµçU‘A…­…•t€ôÕÍ•MÑ…Ñ”¡¹Õ±°¤(€½¹ÍĞmÕÍ•È°Í•ÑUÍ•Ét€ôÕÍ•MÑ…Ñ”¡¹Õ±°¤(€½¹ÍĞm™Õ±±9…µ”°Í•ÑÕ±±9…µ•t€ôÕÍ•MÑ…Ñ” œœ¤(€½¹ÍĞm•ÉÉ½È°Í•ÑÉÉ½Ét€ôÕÍ•MÑ…Ñ” œœ¤(€½¹ÍĞm…Ñ…±½1½…‘¥¹œ°Í•Ñ…Ñ…±½1½…‘¥¹t€ôÕÍ•MÑ…Ñ”¡ÑÉÕ”¤(€½¹ÍĞmÍ…Ù¥¹œ°Í•ÑM…Ù¥¹t€ôÕÍ•MÑ…Ñ”¡™…±Í”¤(€½¹ÍĞmÍ…Ù•‘%°Í•ÑM…Ù•‘%‘t€ôÕÍ•MÑ…Ñ” œœ¤(€½¹ÍĞµ¥¹…Ñ”€ôÑ½‘…å1½…° ¤((€ÕÍ•™™•Ğ  ¤€ôøì(€€€±•Ğ…Ñ¥Ù”€ôÑÉÕ”(€€€AÉ½µ¥Í”¹…±°¡m•ÑA…­…•Ì ¤°•ÑA…­…•	åM±Õœ¡Á…­…•M±Õœ¥t¤(€€€€€€¹Ñ¡•¸ ¡m¥Ñ•µÌ°Í•±•Ñ•‘t¤€ôøì(€€€€€€€¥˜€ ……Ñ¥Ù”¤É•ÑÕÉ¸(€€€€€€€Í•ÑÙ…¥±…‰±•A…­…•Ì¡¥Ñ•µÌ¤(€€€€€€€Í•ÑM•±•Ñ•‘A…­…”¡Í•±•Ñ•¤(€€€€€€€¥˜€ …Í•±•Ñ•¤Í•ÑÉÉ½È °Á…ÅÕ•Ñ”å„¹¼•ÍÓ„ÁÕ‰±¥…‘¼¸±¥”½ÑÉ¼Á…ÅÕ•Ñ”‘•°…Ó…±½¼¸œ¤(€€€€€ô¤(€€€€€€¹…Ñ  ¡•ÉÈ¤€ôøì¥˜€¡…Ñ¥Ù”¤Í•ÑÉÉ½È¡•ÉÈ¹µ•ÍÍ…”ñğ€9¼Í”ÁÕ‘¼½¹ÍÕ±Ñ…È•°Á…ÅÕ•Ñ”•¸MÕÁ…‰…Í”¸œ¤ô¤(€€€€€€¹™¥¹…±±ä  ¤€ôøì¥˜€¡…Ñ¥Ù”¤Í•Ñ…Ñ…±½1½…‘¥¹œ¡™…±Í”¤ô¤((€€€¥˜€¡ÍÕÁ…‰…Í”¤ì(€€€€€Ù½¥ÍÕÁ…‰…Í”¹…ÕÑ ¹•ÑM•ÍÍ¥½¸ ¤¹Ñ¡•¸¡…Íå¹Œ€¡ì‘…Ñ„°•ÉÉ½ÈèÍ•ÍÍ¥½¹ÉÉ½Èô¤€ôøì(€€€€€€€¥˜€ ……Ñ¥Ù”¤É•ÑÕÉ¸(€€€€€€€¥˜€¡Í•ÍÍ¥½¹ÉÉ½È¤ìÍ•ÑÉÉ½È¡Í•ÍÍ¥½¹ÉÉ½È¹µ•ÍÍ…”¤ìÉ•ÑÕÉ¸ô(€€€€€€€¥˜€ …‘…Ñ„¹Í•ÍÍ¥½¸¤É•ÑÕÉ¸(€€€€€€€ÑÉäì(€€€€€€€€€½¹ÍĞÕÉÉ•¹ÑUÍ•È€ô…İ…¥Ğ•ÑÕÉÉ•¹ÑUÍ•È ¤(€€€€€€€€€¥˜€ ……Ñ¥Ù”¤É•ÑÕÉ¸(€€€€€€€€€Í•ÑUÍ•È¡ÕÉÉ•¹ÑUÍ•È¤(€€€€€€€€€½¹ÍĞÁÉ½™¥±”€ô…İ…¥Ğ•Ñ±¥•¹ÑAÉ½™¥±”¡ÕÉÉ•¹ÑUÍ•È¹¥¤(€€€€€€€€€¥˜€¡…Ñ¥Ù”€˜˜ÁÉ½™¥±”ü¹™Õ±±}¹…µ”¤Í•ÑÕ±±9…µ”¡ÁÉ½™¥±”¹™Õ±±}¹…µ”¤(€€€€€€€ô…Ñ €¡•ÉÈ¤ì¥˜€¡…Ñ¥Ù”¤Í•ÑÉÉ½È¡•ÉÈ¹µ•ÍÍ…”ñğ€9¼Í”ÁÕ‘¼½µÁÉ½‰…ÈÑÔÍ•Í§Í¸¸œ¤ô(€€€€€ô¤(€€€€€É•ÑÕÉ¸€ ¤€ôøì…Ñ¥Ù”€ô™…±Í”ô(€€€ô(€€€É•ÑÕÉ¸€ ¤€ôøì…Ñ¥Ù”€ô™…±Í”ô(€ô°mÁ…­…•M±Õt¤((€½¹ÍĞÍÕ‰µ¥ÑI•ÅÕ•ÍĞ€ô…Íå¹Œ€¡•Ù•¹Ğ¤€ôøì(€€€•Ù•¹Ğ¹ÁÉ•Ù•¹Ñ•™…Õ±Ğ ¤ìÍ•ÑÉÉ½È œœ¤ìÍ•ÑM…Ù•‘% œœ¤ìÍ•ÑM…Ù¥¹œ¡ÑÉÕ”¤(€€€½¹ÍĞ™½É´€ô¹•Ü½Éµ…Ñ„¡•Ù•¹Ğ¹ÕÉÉ•¹ÑQ…É•Ğ¤(€€€ÑÉäì(€€€€€½¹ÍĞÉ•ÍÕ±Ğ€ô…İ…¥ĞÉ•…Ñ•M•ÍÍ¥½¹I•ÅÕ•ÍĞ¡ì(€€€€€€€Á…­…•M±Õœ°(€€€€€€€¹…µ”èMÑÉ¥¹œ¡™½É´¹•Ğ ¹…µ”œ¤€üü€œœ¤°(€€€€€€€‘…Ñ”èMÑÉ¥¹œ¡™½É´¹•Ğ ‘…Ñ”œ¤€üü€œœ¤°(€€€€€€€ÑåÁ”èMÑÉ¥¹œ¡™½É´¹•Ğ ÑåÁ”œ¤€üü€œœ¤°(€€€€€€€Á¡½¹”èMÑÉ¥¹œ¡™½É´¹•Ğ Á¡½¹”œ¤€üü€œœ¤°(€€€€€€€µ•ÍÍ…”èMÑÉ¥¹œ¡™½É´¹•Ğ µ•ÍÍ…”œ¤€üü€œœ¤°(€€€€€€€½¹Í•¹Ğè™½É´¹•Ğ ½¹Í•¹Ğœ¤€ôôô€½¸œ°(€€€€€ô¤(€€€€€Í•ÑM…Ù•‘%¡É•ÍÕ±Ğ¹¥¤(€€€€€•Ù•¹Ğ¹ÕÉÉ•¹ÑQ…É•Ğ¹É•Í•Ğ ¤(€€€€€Í•ÑÕ±±9…µ” œœ¤(€€€ô…Ñ €¡•ÉÈ¤ì(€€€€€Í•ÑÉÉ½È¡•ÉÈ¹µ•ÍÍ…”ñğ€9¼Í”ÁÕ‘¼Õ…É‘…È±„Í½±¥¥ÑÕ•¸MÕÁ…‰…Í”¸œ¤(€€€ô™¥¹…±±äìÍ•ÑM…Ù¥¹œ¡™…±Í”¤ô(€ô((€¥˜€¡…Ñ…±½1½…‘¥¹œ¤É•ÑÕÉ¸€ñÍ•Ñ¥½¸±…ÍÍ9…µ”ô‰Á…”µ¥¹ÑÉ¼ˆøñÀÉ½±”ô‰ÍÑ…ÑÕÌˆù…É…¹‘¼•°…Ó…±½¿Š˜ğ½Àøğ½Í•Ñ¥½¸ø(€¥˜€ …Í•±•Ñ•‘A…­…”¤É•ÑÕÉ¸€ñÍ•Ñ¥½¸±…ÍÍ9…µ”ô‰Á…”µ¥¹ÑÉ¼ˆøñÀ±…ÍÍ9…µ”ô‰•å•‰É½ÜˆùAEUQ9<%MA=9%	1ğ½Àøñ Äù±¥”Õ¹„•áÁ•É¥•¹¥„ğ½ Äùí•ÉÉ½È€˜˜€ñÀ±…ÍÍ9…µ”ô‰‘•µ¼µ¹½Ñ¥”ˆÉ½±”ô‰…±•ÉĞˆùí•ÉÉ½Éôğ½Àùôñ„±…ÍÍ9…µ”ô‰‰ÕÑÑ½¸‰ÕÑÑ½¸´µ‘…É¬ˆ¡É•˜ôˆŒ½Á…ÅÕ•Ñ•ÌˆùY•ÈÁ…ÅÕ•Ñ•Ìğ½„øğ½Í•Ñ¥½¸ø((€É•ÑÕÉ¸€ (€€€€ñÍ•Ñ¥½¸±…ÍÍ9…µ”ô‰‰½½­¥¹œµÁ…”Í•Ñ¥½¸µÍ¡•±°ˆø(€€€€€€ñ‘¥Ø±…ÍÍ9…µ”ô‰‰½½­¥¹œµ…Í¥‘”ˆø(€€€€€€€€ñ„±…ÍÍ9…µ”ô‰‰…¬µ±¥¹¬ˆ¡É•˜ôˆŒ¼ˆûŠ@Y½±Ù•È…°¥¹¥¥¼ğ½„ø(€€€€€€€€ñÀ±…ÍÍ9…µ”ô‰•å•‰É½ÜˆùM=1%%QUMM'M8ğ½Àø(€€€€€€€€ñ Äù!……µ½Ì•ÍÁ…¥¼Á…É„ÑÔ¡¥ÍÑ½É¥„¸ğ½ Äø(€€€€€€€€ñÀù±¥”±„™•¡„ÅÕ”Ñ”¥¹Ñ•É•Í„¸QÔÍ½±¥¥ÑÕÅÕ•‘…Ë„Á•¹‘¥•¹Ñ”¡…ÍÑ„ÅÕ”½¹™¥Éµ•µ½ÌÍÔ‘¥ÍÁ½¹¥‰¥±¥‘…¸ğ½Àø(€€€€€€€€ñ…ÉÑ¥±”±…ÍÍ9…µ”ô‰‰½½­¥¹œµÍÕµµ…ÉäˆøñÀ±…ÍÍ9…µ”ô‰•å•‰É½ÜˆùAEUQM1%=9<ğ½Àøñ ÈùíÍ•±•Ñ•‘A…­…”¹¹…µ•ôğ½ ÈøñÀ±…ÍÍ9…µ”ô‰‰½½­¥¹œµÍÕµµ…Éå}}ÁÉ¥”ˆùíÍ•±•Ñ•‘A…­…”¹ÁÉ¥•ôñÍÁ…¸ø€¼Í•Í§Í¸ğ½ÍÁ…¸øğ½ÀøñÕ°ùíÍ•±•Ñ•‘A…­…”¹™•…ÑÕÉ•Ì¹µ…À ¡™•…ÑÕÉ”¤€ôø€ñ±¤­•äõí™•…ÑÕÉ•ôùí™•…ÑÕÉ•ôğ½±¤ø¥ôğ½Õ°øğ½…ÉÑ¥±”ø(€€€€€€€€ñ‘¥Ø±…ÍÍ9…µ”ô‰Á…åµ•¹Ğµ¹½Ñ”ˆøñÍÁ…¸…É¥„µ¡¥‘‘•¸ô‰ÑÉÕ”ˆûŠ^ğ½ÍÁ…¸øñÀøñÍÑÉ½¹œùA…¼Í•ÕÉ¼°Á…Í¼„Á…Í¼¸ğ½ÍÑÉ½¹œøñ‰È€¼ù9¼Í½±¥¥Ñ…µ½Ì‘…Ñ½Ì‘”Ñ…É©•Ñ„…Å×´¸°Á…¼Í”½½É‘¥¹„‘•ÍÁ×¥Ì‘”½¹™¥Éµ…È‘¥ÍÁ½¹¥‰¥±¥‘…ä½¹‘¥¥½¹•Ì¸ğ½Àøğ½‘¥Øø(€€€€€€ğ½‘¥Øø(€€€€€€ñ‘¥Ø±…ÍÍ9…µ”ô‰‰½½­¥¹œµ™½É´µÁ…¹•°ˆø(€€€€€€€€ñ ÈùM½±¥¥Ñ„ÑÔÍ•Í§Í¸ğ½ ÈøñÀ±…ÍÍ9…µ”ô‰™½É´µ±•…ˆù1½Ì…µÁ½Ìµ…É…‘½Ì½¸€¨Í½¸¹••Í…É¥½Ì¸ğ½Àø(€€€€€€€ì…¥ÍMÕÁ…‰…Í•½¹™¥ÕÉ•€˜˜€ñÀ±…ÍÍ9…µ”ô‰‘•µ¼µ¹½Ñ¥”ˆÉ½±”ô‰…±•ÉĞˆù1„½¹•á§Í¸Ñ½‘…Ûµ„¹¼•ÍÓ„½¹™¥ÕÉ…‘„¸Å…‘”±„UI0ä±„±…Ù”ÁÕ‰±¥…‰±”„€¹•¹Ø¹±½…±€Á…É„Õ…É‘…ÈÍ½±¥¥ÑÕ‘•Ì•¸MÕÁ…‰…Í”¸ğ½Àùô(€€€€€€€í•ÉÉ½È€˜˜€ñÀ±…ÍÍ9…µ”ô‰‘•µ¼µ¹½Ñ¥”ˆÉ½±”ô‰…±•ÉĞˆùí•ÉÉ½Éôğ½Àùô(€€€€€€€íÍ…Ù•‘%€˜˜€ñ‘¥Ø±…ÍÍ9…µ”ô‰‘•µ¼µ¹½Ñ¥”ˆÉ½±”ô‰ÍÑ…ÑÕÌˆøñÍÑÉ½¹œùM½±¥¥ÑÕÕ…É‘…‘„•¸MÕÁ…‰…Í”¸ğ½ÍÑÉ½¹œøQÔÍ½±¥¥ÑÕÅÕ•“ÌÁ•¹‘¥•¹Ñ”¸€ñ„¡É•˜ôˆŒ½µ¥ÌµÍ½±¥¥ÑÕ‘•Ìˆù½¹ÍÕ±Ñ„ÑÔ¡¥ÍÑ½É¥…°ğ½„ø¸ğ½‘¥Øùô(€€€€€€€í¥ÍMÕÁ…‰…Í•½¹™¥ÕÉ•€˜˜€…ÕÍ•È€˜˜€ñ‘¥Ø±…ÍÍ9…µ”ô‰…•ÍÌµ…ÉˆøñÀùY•É¥™¥„ÑÔ½ÉÉ•¼Á…É„…Í½¥…È±„Í½±¥¥ÑÕ„ÑÔÕ•¹Ñ„ä½¹ÍÕ±Ñ…ÈÍÔ•ÍÑ…‘¼¸ğ½Àøñ‰ÕÑÑ½¸±…ÍÍ9…µ”ô‰‰ÕÑÑ½¸‰ÕÑÑ½¸´µ‘…É¬ˆ½¹±¥¬õí½Á•¹•ÍÍ½ÉÕÉÉ•¹ÑI½ÕÑ•ôÑåÁ”ô‰‰ÕÑÑ½¸ˆù%¹¥¥…ÈÍ•Í§Í¸½¸½ÉÉ•¼ğ½‰ÕÑÑ½¸øğ½‘¥Øùô(€€€€€€€í¥ÍMÕÁ…‰…Í•½¹™¥ÕÉ•€˜˜ÕÍ•È€˜˜€…ÕÍ•È¹•µ…¥±}½¹™¥Éµ•‘}…Ğ€˜˜€ñÀ±…ÍÍ9…µ”ô‰‘•µ¼µ¹½Ñ¥”ˆÉ½±”ô‰…±•ÉĞˆùY•É¥™¥„ÑÔ½ÉÉ•¼…¹Ñ•Ì‘”•¹Ù¥…ÈÕ¹„Í½±¥¥ÑÕ¸€ñ„¡É•˜ôˆŒ½…•‘•ÈˆùM½±¥¥Ñ…ÈÕ¸•¹±…”¹Õ•Ù¼ğ½„øğ½Àùô(€€€€€€€í¥ÍMÕÁ…‰…Í•½¹™¥ÕÉ•€˜˜ÕÍ•Èü¹•µ…¥±}½¹™¥Éµ•‘}…Ğ€˜˜€ñ™½É´±…ÍÍ9…µ”ô‰‰½½­¥¹œµ™½É´ˆ½¹MÕ‰µ¥ĞõíÍÕ‰µ¥ÑI•ÅÕ•ÍÑôø(€€€€€€€€€€ñ‘¥Ø±…ÍÍ9…µ”ô‰™½É´µ™¥•±ˆøñ±…‰•°¡Ñµ±½Èô‰‰½½­¥¹œµÁ…­…”ˆùA…ÅÕ•Ñ”Í•±•¥½¹…‘¼€¨ğ½±…‰•°øñÍ•±•Ğ¥ô‰‰½½­¥¹œµÁ…­…”ˆ½¹¡…¹”õì¡•Ù•¹Ğ¤€ôøìİ¥¹‘½Ü¹±½…Ñ¥½¸¹¡…Í €ô€Œ½É•Í•ÉÙ…È¼‘í•Ù•¹Ğ¹Ñ…É•Ğ¹Ù…±Õ•õ€õôÙ…±Õ”õíÍ•±•Ñ•‘A…­…”¹Í±Õôùí…Ù…¥±…‰±•A…­…•Ì¹µ…À ¡¥Ñ•´¤€ôø€ñ½ÁÑ¥½¸­•äõí¥Ñ•´¹Í±ÕôÙ…±Õ”õí¥Ñ•´¹Í±Õôùí¥Ñ•´¹¹…µ•ôƒŠPí¥Ñ•´¹ÁÉ¥•ôğ½½ÁÑ¥½¸ø¥ôğ½Í•±•Ğøğ½‘¥Øø(€€€€€€€€€€ñ‘¥Ø±…ÍÍ9…µ”ô‰™½É´µÉ½Üˆøñ‘¥Ø±…ÍÍ9…µ”ô‰™½É´µ™¥•±ˆøñ±…‰•°¡Ñµ±½Èô‰±¥•¹Ğµ¹…µ”ˆù9½µ‰É”½µÁ±•Ñ¼€¨ğ½±…‰•°øñ¥¹ÁÕĞ…ÕÑ½½µÁ±•Ñ”ô‰¹…µ”ˆ¥ô‰±¥•¹Ğµ¹…µ”ˆµ…á1•¹Ñ ôˆÄÀÀˆ¹…µ”ô‰¹…µ”ˆ½¹¡…¹”õì¡•Ù•¹Ğ¤€ôøÍ•ÑÕ±±9…µ”¡•Ù•¹Ğ¹Ñ…É•Ğ¹Ù…±Õ”¥ôÁ±…•¡½±‘•Èô‰QÔ¹½µ‰É”ˆÉ•ÅÕ¥É•Ù…±Õ”õí™Õ±±9…µ•ô€¼øğ½‘¥Øøñ‘¥Ø±…ÍÍ9…µ”ô‰™½É´µ™¥•±ˆøñ±…‰•°¡Ñµ±½Èô‰±¥•¹Ğµ•µ…¥°ˆù½ÉÉ•¼Ù•É¥™¥…‘¼ğ½±…‰•°øñ¥¹ÁÕĞ…ÕÑ½½µÁ±•Ñ”ô‰•µ…¥°ˆ¥ô‰±¥•¹Ğµ•µ…¥°ˆÉ•…‘=¹±äÙ…±Õ”õíÕÍ•È¹•µ…¥°€üü€œô€¼øğ½‘¥Øøğ½‘¥Øø(€€€€€€€€€€ñ‘¥Ø±…ÍÍ9…µ”ô‰™½É´µÉ½Üˆøñ‘¥Ø±…ÍÍ9…µ”ô‰™½É´µ™¥•±ˆøñ±…‰•°¡Ñµ±½Èô‰±¥•¹ĞµÁ¡½¹”ˆùQ•³¥™½¹¼ğ½±…‰•°øñ¥¹ÁÕĞ…ÕÑ½½µÁ±•Ñ”ô‰Ñ•°ˆ¥ô‰±¥•¹ĞµÁ¡½¹”ˆµ…á1•¹Ñ ôˆÌÀˆ¹…µ”ô‰Á¡½¹”ˆÁ±…•¡½±‘•Èôˆ¬ÔäÄ€¸¸¸ˆÑåÁ”ô‰Ñ•°ˆ€¼øğ½‘¥Øøñ‘¥Ø±…ÍÍ9…µ”ô‰™½É´µ™¥•±ˆøñ±…‰•°¡Ñµ±½Èô‰ÁÉ½©•Ğµ‘…Ñ”ˆù•¡„‘”¥¹Ñ•Ë¥Ì€¨ğ½±…‰•°øñ¥¹ÁÕĞ‘•™…Õ±ÑY…±Õ”õíµ¥¹…Ñ•ô¥ô‰ÁÉ½©•Ğµ‘…Ñ”ˆµ¥¸õíµ¥¹…Ñ•ô¹…µ”ô‰‘…Ñ”ˆÉ•ÅÕ¥É•ÑåÁ”ô‰‘…Ñ”ˆ€¼øğ½‘¥Øøğ½‘¥Øø(€€€€€€€€€€ñ‘¥Ø±…ÍÍ9…µ”ô‰™½É´µ™¥•±ˆøñ±…‰•°¡Ñµ±½Èô‰ÁÉ½©•ĞµÑåÁ”ˆùQ¥Á¼‘”Í•Í§Í¸ğ½±…‰•°øñÍ•±•Ğ¥ô‰ÁÉ½©•ĞµÑåÁ”ˆ¹…µ”ô‰ÑåÁ”ˆ‘•™…Õ±ÑY…±Õ”ôˆˆøñ½ÁÑ¥½¸Ù…±Õ”ôˆˆùM•±•¥½¹„Õ¹„½Á§Í¸ğ½½ÁÑ¥½¸øñ½ÁÑ¥½¸ù	½‘„ğ½½ÁÑ¥½¸øñ½ÁÑ¥½¸ùI•ÑÉ…Ñ¼ğ½½ÁÑ¥½¸øñ½ÁÑ¥½¸ùÙ•¹Ñ¼ğ½½ÁÑ¥½¸øñ½ÁÑ¥½¸ùAÉ½å•Ñ¼•‘¥Ñ½É¥…°ğ½½ÁÑ¥½¸øñ½ÁÑ¥½¸ù=ÑÉ¼ğ½½ÁÑ¥½¸øğ½Í•±•Ğøğ½‘¥Øø(€€€€€€€€€€ñ‘¥Ø±…ÍÍ9…µ”ô‰™½É´µ™¥•±ˆøñ±…‰•°¡Ñµ±½Èô‰ÁÉ½©•Ğµµ•ÍÍ…”ˆû
-ıE×¤Ñ”ÕÍÑ…Ëµ„É•…Èü€¨ğ½±…‰•°øñÑ•áÑ…É•„¥ô‰ÁÉ½©•Ğµµ•ÍÍ…”ˆµ…á1•¹Ñ ôˆÄÈÀÀˆ¹…µ”ô‰µ•ÍÍ…”ˆÁ±…•¡½±‘•Èô‰½µÁ…ÉÑ”ƒé¹¥…µ•¹Ñ”±½Ì‘•Ñ…±±•Ì¹••Í…É¥½ÌÁ…É„Á±…¹¥™¥…ÈÑÔÍ•Í§Í»Š˜ˆÉ•ÅÕ¥É•É½İÌôˆÔˆ€¼øğ½‘¥Øø(€€€€€€€€€€ñ±…‰•°±…ÍÍ9…µ”ô‰ÁÉ¥Ù…äµ½¹Í•¹Ğˆøñ¥¹ÁÕĞ¹…µ”ô‰½¹Í•¹ĞˆÉ•ÅÕ¥É•ÑåÁ”ô‰¡•­‰½àˆ€¼øñÍÁ…¸ù!”±—µ‘¼•°…Ù¥Í¼‘”ÁÉ¥Ù…¥‘…ä…ÕÑ½É¥é¼•°ÕÍ¼‘”•ÍÑ½Ì‘…Ñ½ÌÁ…É„•ÍÑ¥½¹…ÈäÉ•ÍÁ½¹‘•È„µ¤Í½±¥¥ÑÕ‘”Í•Í§Í¸¸€¨ğ½ÍÁ…¸øğ½±…‰•°ø(€€€€€€€€€€ñ‰ÕÑÑ½¸±…ÍÍ9…µ”ô‰‰ÕÑÑ½¸‰ÕÑÑ½¸´µ‘…É¬‰½½­¥¹œµ™½Éµ}}ÍÕ‰µ¥Ğˆ‘¥Í…‰±•õíÍ…Ù¥¹ôÑåÁ”ô‰ÍÕ‰µ¥ĞˆùíÍ…Ù¥¹œ€ü€¹Ù¥…¹‘¿Š˜œ€è€¹Ù¥…ÈÍ½±¥¥ÑÕô€ñÍÁ…¸…É¥„µ¡¥‘‘•¸ô‰ÑÉÕ”ˆûŠ\ğ½ÍÁ…¸øğ½‰ÕÑÑ½¸ø(€€€€€€€€€€ñÀ±…ÍÍ9…µ”ô‰™½É´µ‘¥Í±…¥µ•Èˆù1„Í½±¥¥ÑÕÅÕ•‘„Á•¹‘¥•¹Ñ”ì±„™•¡„¹¼•ÍÓ„½¹™¥Éµ…‘„¸9¼•¹Ûµ•Ì‘…Ñ½Ì‘”Á…¼•¸•ÍÑ”™½ÉµÕ±…É¥¼¸ğ½Àø(€€€€€€€€ğ½™½É´ùô(€€€€€€ğ½‘¥Øø(€€€€ğ½Í•Ñ¥½¸ø(€€¤)ô(
+import { useEffect, useState } from 'react'
+import { packages as fallbackPackages } from '../data/siteContent.js'
+import { isSupabaseConfigured, supabase } from '../lib/supabase.js'
+import {
+  createSessionRequest,
+  getClientProfile,
+  getCurrentUser,
+  getPackages,
+  getPackageBySlug,
+  getSessionRequests,
+  setSessionRequestStatus,
+  updateMySessionRequest,
+} from '../lib/supabaseData.js'
+
+const statusLabels = { pending: 'Pendiente', confirmed: 'Confirmada', cancelled: 'Cancelada' }
+const ACCESS_RETURN_ROUTE_KEY = 'lumina-auth-return-route'
+
+function humanDate(value) {
+  if (!value) return 'Fecha no disponible'
+  return new Intl.DateTimeFormat('es-BO', { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(`${value.slice(0, 10)}T12:00:00Z`))
+}
+
+function todayLocal() {
+  const today = new Date()
+  return `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, '0')}-${String(today.getDate()).padStart(2, '0')}`
+}
+
+function openAccessForCurrentRoute() {
+  window.sessionStorage.setItem(ACCESS_RETURN_ROUTE_KEY, window.location.hash)
+  window.location.hash = '#/acceder'
+}
+
+function RequestCard({ request, staff, canManage, onStatusChange, onUpdate, busyId }) {
+  const [editing, setEditing] = useState(false)
+  const [editError, setEditError] = useState('')
+  const [form, setForm] = useState({ date: request.date, type: request.type ?? '', phone: request.phone ?? '', message: request.message ?? '' })
+  const selectedPackage = fallbackPackages.find((item) => item.slug === request.packageSlug)
+  const status = statusLabels[request.status] ?? request.status
+
+  const saveChanges = async (event) => {
+    event.preventDefault()
+    setEditError('')
+    try {
+      await onUpdate(request, form)
+      setEditing(false)
+    } catch (error) {
+      setEditError(error.message || 'No se pudo actualizar la solicitud.')
+    }
+  }
+
+  return (
+    <article className="request-card">
+      <div className="request-card__heading">
+        <div><p className="eyebrow">SOLICITUD {String(request.id ?? '').slice(0, 8)}</p><h3>{request.packageName ?? selectedPackage?.name ?? 'Paquete consultado'}</h3></div>
+        <span className={`request-status request-status--${request.status}`}>{status}</span>
+      </div>
+      <p>Fecha solicitada: <strong>{humanDate(request.date)}</strong></p>
+      {staff && <p>Cliente: <strong>{request.name}</strong> Â· {request.email}{request.phone ? ` Â· ${request.phone}` : ''}</p>}
+      {request.type && <p>Tipo: {request.type}</p>}
+      {request.message && <p className="request-card__message">{request.message}</p>}
+      {request.createdAt && <p className="request-card__meta">Recibida {humanDate(request.createdAt)}</p>}
+
+      {!staff && request.status === 'pending' && !editing && (
+        <div className="request-card__actions"><button className="button button--outline" onClick={() => setEditing(true)} type="button">Corregir solicitud</button></div>
+      )}
+      {editing && (
+        <form className="request-edit-form" onSubmit={saveChanges}>
+          {editError && <p className="demo-notice" role="alert">{editError}</p>}
+          <div className="form-field"><label htmlFor={`request-date-${request.id}`}>Fecha de interÃ©s *</label><input id={`request-date-${request.id}`} min={todayLocal()} onChange={(event) => setForm((current) => ({ ...current, date: event.target.value }))} required type="date" value={form.date} /></div>
+          <div className="form-field"><label htmlFor={`request-type-${request.id}`}>Tipo de sesiÃ³n</label><select id={`request-type-${request.id}`} onChange={(event) => setForm((current) => ({ ...current, type: event.target.value }))} value={form.type}><option value="">Selecciona una opciÃ³n</option><option>Boda</option><option>Retrato</option><option>Evento</option><option>Proyecto editorial</option><option>Otro</option></select></div>
+          <div className="form-field"><label htmlFor={`request-phone-${request.id}`}>TelÃ©fono</label><input id={`request-phone-${request.id}`} maxLength="30" onChange={(event) => setForm((current) => ({ ...current, phone: event.target.value }))} type="tel" value={form.phone} /></div>
+          <div className="form-field"><label htmlFor={`request-message-${request.id}`}>Mensaje *</label><textarea id={`request-message-${request.id}`} maxLength="1200" onChange={(event) => setForm((current) => ({ ...current, message: event.target.value }))} required rows="4" value={form.message} /></div>
+          <div className="request-card__actions"><button className="button button--dark" disabled={busyId === request.id} type="submit">{busyId === request.id ? 'Guardandoâ€¦' : 'Guardar cambios'}</button><button className="button button--outline" onClick={() => { setEditing(false); setEditError('') }} type="button">Cancelar</button></div>
+        </form>
+      )}
+      {staff && canManage && request.status === 'pending' && <div className="request-card__actions"><button className="button button--dark" disabled={busyId === request.id} onClick={() => onStatusChange(request, 'confirmed')} type="button">Confirmar</button><button className="button button--outline" disabled={busyId === request.id} onClick={() => onStatusChange(request, 'cancelled')} type="button">Cancelar</button></div>}
+    </article>
+  )
+}
+
+function RequestsPage({ staff = false }) {
+  const [requests, setRequests] = useState([])
+  const [user, setUser] = useState(null)
+  const [error, setError] = useState('')
+  const [loading, setLoading] = useState(true)
+  const [busyId, setBusyId] = useState(null)
+  const permissions = user?.app_metadata?.lumina_permissions ?? []
+  const canRead = !staff || permissions.includes('requests:read')
+  const canManage = staff && permissions.includes('requests:manage')
+
+  const loadRequests = async () => {
+    setLoading(true); setError('')
+    try {
+      const currentUser = await getCurrentUser()
+      setUser(currentUser)
+      if (!currentUser?.email_confirmed_at) {
+        setRequests([])
+        return
+      }
+      if (staff && !currentUser.app_metadata?.lumina_permissions?.includes('requests:read')) {
+        setRequests([])
+        return
+      }
+      setRequests(await getSessionRequests())
+    } catch (err) {
+      setError(err.message || 'No se pudo cargar el historial desde Supabase.')
+    } finally {
+      setLoading(false)
+    }
+  }
+
+  useEffect(() => {
+    if (!isSupabaseConfigured) { setLoading(false); return undefined }
+    let active = true
+    const load = async () => {
+      try {
+        const currentUser = await getCurrentUser()
+        if (!active) return
+        setUser(currentUser)
+        if (!currentUser?.email_confirmed_at) return
+        if (staff && !currentUser.app_metadata?.lumina_permissions?.includes('requests:read')) return
+        const rows = await getSessionRequests()
+        if (active) setRequests(rows)
+      } catch (err) {
+        if (active && !String(err.message).includes('Auth session missing')) setError(err.message || 'No se pudo cargar el historial desde Supabase.')
+      } finally {
+        if (active) setLoading(false)
+      }
+    }
+    void load()
+    return () => { active = false }
+  }, [staff])
+
+  const changeStatus = async (request, status) => {
+    setBusyId(request.id); setError('')
+    try {
+      await setSessionRequestStatus(request.id, status)
+      await loadRequests()
+    } catch (err) { setError(err.message || 'No se pudo cambiar el estado.') } finally { setBusyId(null) }
+  }
+
+  const updateRequest = async (request, changes) => {
+    setBusyId(request.id); setError('')
+    try {
+      await updateMySessionRequest(request.id, changes)
+      await loadRequests()
+    } finally { setBusyId(null) }
+  }
+
+  return (
+    <section className="requests-page section-shell">
+      <p className="eyebrow">{staff ? 'AGENDA DEL ESTUDIO' : 'TU ESPACIO EN LUMINA'}</p>
+      <h1>{staff ? 'Gestiona la agenda.' : 'Tus solicitudes.'}</h1>
+      <p>{staff ? 'Revisa las consultas recibidas y actualiza su estado.' : 'Consulta y corrige tus solicitudes pendientes.'}</p>
+      {!isSupabaseConfigured && <p className="demo-notice" role="alert">Conecta Supabase configurando las variables de entorno del proyecto.</p>}
+      {error && <p className="demo-notice" role="alert">{error}</p>}
+      {isSupabaseConfigured && !user && !loading && <p className="demo-notice" role="status">Verifica tu correo para consultar solicitudes. <a href="#/acceder">Iniciar sesiÃ³n</a></p>}
+      {isSupabaseConfigured && user && !user.email_confirmed_at && <p className="demo-notice" role="alert">Tu correo todavÃ­a no estÃ¡ verificado. <a href="#/acceder">Solicitar un enlace nuevo</a></p>}
+      {staff && user && user.email_confirmed_at && !canRead && <p className="demo-notice" role="alert">Tu cuenta no tiene el permiso de personal `requests:read`.</p>}
+      {staff && canRead && !canManage && user && <p className="demo-notice" role="status">Puedes consultar la agenda; tu cuenta no tiene `requests:manage` para cambiar estados.</p>}
+      {user?.email_confirmed_at && canRead && <button className="button button--outline requests-page__refresh" onClick={() => void loadRequests()} type="button">Actualizar historial</button>}
+      {loading ? <p className="requests-page__empty" role="status">Cargando solicitudesâ€¦</p> : requests.length ? <div className="requests-list">{requests.map((request) => <RequestCard busyId={busyId} canManage={canManage} key={request.id} onStatusChange={changeStatus} onUpdate={updateRequest} request={request} staff={staff} />)}</div> : user?.email_confirmed_at && canRead && !error ? <p className="requests-page__empty">TodavÃ­a no hay solicitudes en este historial.</p> : null}
+      <a className="back-link" href="#/">Volver al inicio</a>
+    </section>
+  )
+}
+
+export function ClientRequestsPage() { return <RequestsPage /> }
+export function StaffRequestsPage() { return <RequestsPage staff /> }
+
+export default function BookingPage({ packageSlug }) {
+  const [availablePackages, setAvailablePackages] = useState(fallbackPackages)
+  const [selectedPackage, setSelectedPackage] = useState(null)
+  const [user, setUser] = useState(null)
+  const [fullName, setFullName] = useState('')
+  const [error, setError] = useState('')
+  const [catalogLoading, setCatalogLoading] = useState(true)
+  const [saving, setSaving] = useState(false)
+  const [savedId, setSavedId] = useState('')
+  const minDate = todayLocal()
+
+  useEffect(() => {
+    let active = true
+    Promise.all([getPackages(), getPackageBySlug(packageSlug)])
+      .then(([items, selected]) => {
+        if (!active) return
+        setAvailablePackages(items)
+        setSelectedPackage(selected)
+        if (!selected) setError('El paquete ya no estÃ¡ publicado. Elige otro paquete del catÃ¡logo.')
+      })
+      .catch((err) => { if (active) setError(err.message || 'No se pudo consultar el paquete en Supabase.') })
+      .finally(() => { if (active) setCatalogLoading(false) })
+
+    if (supabase) {
+      void supabase.auth.getSession().then(async ({ data, error: sessionError }) => {
+        if (!active) return
+        if (sessionError) { setError(sessionError.message); return }
+        if (!data.session) return
+        try {
+          const currentUser = await getCurrentUser()
+          if (!active) return
+          setUser(currentUser)
+          const profile = await getClientProfile(currentUser.id)
+          if (active && profile?.full_name) setFullName(profile.full_name)
+        } catch (err) { if (active) setError(err.message || 'No se pudo comprobar tu sesiÃ³n.') }
+      })
+      return () => { active = false }
+    }
+    return () => { active = false }
+  }, [packageSlug])
+
+  const submitRequest = async (event) => {
+    event.preventDefault(); setError(''); setSavedId(''); setSaving(true)
+    const form = new FormData(event.currentTarget)
+    try {
+      const result = await createSessionRequest({
+        packageSlug,
+        name: String(form.get('name') ?? ''),
+        date: String(form.get('date') ?? ''),
+        type: String(form.get('type') ?? ''),
+        phone: String(form.get('phone') ?? ''),
+        message: String(form.get('message') ?? ''),
+        consent: form.get('consent') === 'on',
+      })
+      setSavedId(result.id)
+      event.currentTarget.reset()
+      setFullName('')
+    } catch (err) {
+      setError(err.message || 'No se pudo guardar la solicitud en Supabase.')
+    } finally { setSaving(false) }
+  }
+
+  if (catalogLoading) return <section className="page-intro"><p role="status">Cargando el catÃ¡logoâ€¦</p></section>
+  if (!selectedPackage) return <section className="page-intro"><p className="eyebrow">PAQUETE NO DISPONIBLE</p><h1>Elige una experiencia</h1>{error && <p className="demo-notice" role="alert">{error}</p>}<a className="button button--dark" href="#/paquetes">Ver paquetes</a></section>
+
+  return (
+    <section className="booking-page section-shell">
+      <div className="booking-aside">
+        <a className="back-link" href="#/">â† Volver al inicio</a>
+        <p className="eyebrow">SOLICITUD DE SESIÃ“N</p>
+        <h1>Hagamos espacio para tu historia.</h1>
+        <p>Elige la fecha que te interesa. Tu solicitud quedarÃ¡ pendiente hasta que confirmemos su disponibilidad.</p>
+        <article className="booking-summary"><p className="eyebrow">PAQUETE SELECCIONADO</p><h2>{selectedPackage.name}</h2><p className="booking-summary__price">{selectedPackage.price}<span> / sesiÃ³n</span></p><ul>{selectedPackage.features.map((feature) => <li key={feature}>{feature}</li>)}</ul></article>
+        <div className="payment-note"><span aria-hidden="true">â—‡</span><p><strong>Pago seguro, paso a paso.</strong><br />No solicitamos datos de tarjeta aquÃ­. El pago se coordina despuÃ©s de confirmar disponibilidad y condiciones.</p></div>
+      </div>
+      <div className="booking-form-panel">
+        <h2>Solicita tu sesiÃ³n</h2><p className="form-lead">Los campos marcados con * son necesarios.</p>
+        {!isSupabaseConfigured && <p className="demo-notice" role="alert">La conexiÃ³n todavÃ­a no estÃ¡ configurada. AÃ±ade la URL y la clave publicable a `.env.local` para guardar solicitudes en Supabase.</p>}
+        {error && <p className="demo-notice" role="alert">{error}</p>}
+        {savedId && <div className="demo-notice" role="status"><strong>Solicitud guardada en Supabase.</strong> Tu solicitud quedÃ³ pendiente. <a href="#/mis-solicitudes">Consulta tu historial</a>.</div>}
+        {isSupabaseConfigured && !user && <div className="access-card"><p>Verifica tu correo para asociar la solicitud a tu cuenta y consultar su estado.</p><button className="button button--dark" onClick={openAccessForCurrentRoute} type="button">Iniciar sesiÃ³n con correo</button></div>}
+        {isSupabaseConfigured && user && !user.email_confirmed_at && <p className="demo-notice" role="alert">Verifica tu correo antes de enviar una solicitud. <a href="#/acceder">Solicitar un enlace nuevo</a></p>}
+        {isSupabaseConfigured && user?.email_confirmed_at && <form className="booking-form" onSubmit={submitRequest}>
+          <div className="form-field"><label htmlFor="booking-package">Paquete seleccionado *</label><select id="booking-package" onChange={(event) => { window.location.hash = `#/reservar/${event.target.value}` }} value={selectedPackage.slug}>{availablePackages.map((item) => <option key={item.slug} value={item.slug}>{item.name} â€” {item.price}</option>)}</select></div>
+          <div className="form-row"><div className="form-field"><label htmlFor="client-name">Nombre completo *</label><input autoComplete="name" id="client-name" maxLength="100" name="name" onChange={(event) => setFullName(event.target.value)} placeholder="Tu nombre" required value={fullName} /></div><div className="form-field"><label htmlFor="client-email">Correo verificado</label><input autoComplete="email" id="client-email" readOnly value={user.email ?? ''} /></div></div>
+          <div className="form-row"><div className="form-field"><label htmlFor="client-phone">TelÃ©fono</label><input autoComplete="tel" id="client-phone" maxLength="30" name="phone" placeholder="+591 ..." type="tel" /></div><div className="form-field"><label htmlFor="project-date">Fecha de interÃ©s *</label><input defaultValue={minDate} id="project-date" min={minDate} name="date" required type="date" /></div></div>
+          <div className="form-field"><label htmlFor="project-type">Tipo de sesiÃ³n</label><select id="project-type" name="type" defaultValue=""><option value="">Selecciona una opciÃ³n</option><option>Boda</option><option>Retrato</option><option>Evento</option><option>Proyecto editorial</option><option>Otro</option></select></div>
+          <div className="form-field"><label htmlFor="project-message">Â¿QuÃ© te gustarÃ­a crear? *</label><textarea id="project-message" maxLength="1200" name="message" placeholder="Comparte Ãºnicamente los detalles necesarios para planificar tu sesiÃ³nâ€¦" required rows="5" /></div>
+          <label className="privacy-consent"><input name="consent" required type="checkbox" /><span>He leÃ­do el aviso de privacidad y autorizo el uso de estos datos para gestionar y responder a mi solicitud de sesiÃ³n. *</span></label>
+          <button className="button button--dark booking-form__submit" disabled={saving} type="submit">{saving ? 'Enviandoâ€¦' : 'Enviar solicitud'} <span aria-hidden="true">â†—</span></button>
+          <p className="form-disclaimer">La solicitud queda pendiente; la fecha no estÃ¡ confirmada. No envÃ­es datos de pago en este formulario.</p>
+        </form>}
+      </div>
+    </section>
+  )
+}
