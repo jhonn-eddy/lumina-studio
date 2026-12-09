@@ -5,8 +5,11 @@ const supabasePublishableKey = import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY
 
 export const isSupabaseConfigured = Boolean(supabaseUrl && supabasePublishableKey)
 
-export const supabase = isSupabaseConfigured
-  ? createClient(supabaseUrl, supabasePublishableKey, {
+let supabaseClient = null
+
+if (isSupabaseConfigured) {
+  try {
+    supabaseClient = createClient(supabaseUrl, supabasePublishableKey, {
       auth: {
         flowType: 'pkce',
         autoRefreshToken: true,
@@ -14,4 +17,9 @@ export const supabase = isSupabaseConfigured
         detectSessionInUrl: true,
       },
     })
-  : null
+  } catch (error) {
+    console.error('No se pudo inicializar Supabase:', error)
+  }
+}
+
+export const supabase = supabaseClient

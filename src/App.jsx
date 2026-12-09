@@ -29,13 +29,25 @@ function readRoute() {
   return route.startsWith('/') ? route : `/${route}`
 }
 
+function readSavedTheme() {
+  try {
+    return window.localStorage.getItem('lumina-theme') === 'dark' ? 'dark' : 'light'
+  } catch {
+    return 'light'
+  }
+}
+
 export default function App() {
   const [route, setRoute] = useState(readRoute)
-  const [theme, setTheme] = useState(() => window.localStorage.getItem('lumina-theme') === 'dark' ? 'dark' : 'light')
+  const [theme, setTheme] = useState(readSavedTheme)
 
   useEffect(() => {
     document.body.dataset.theme = theme
-    window.localStorage.setItem('lumina-theme', theme)
+    try {
+      window.localStorage.setItem('lumina-theme', theme)
+    } catch {
+      // The site remains usable when browser storage is disabled.
+    }
   }, [theme])
 
   useEffect(() => {
