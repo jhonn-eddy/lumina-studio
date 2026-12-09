@@ -14,7 +14,7 @@ export default function HomePage() {
       if (active) setPackages(items)
     }).catch((error) => {
       if (!active) return
-      setPackages([])
+      setPackages(fallbackPackages)
       setCatalogError(error.message || 'No se pudo cargar el catálogo de Supabase.')
     })
     return () => { active = false }

@@ -9,13 +9,13 @@ function requireSupabase() {
   return supabase
 }
 
-function priceLabel(amount, currencyCode = 'BOB') {
+function priceLabel(amount) {
   const formatted = new Intl.NumberFormat('es-BO', { maximumFractionDigits: 2 }).format(Number(amount))
-  return currencyCode === 'BOB' ? `Desde Bs ${formatted}` : `Desde ${currencyCode} ${formatted}`
+  return `Desde Bs ${formatted}`
 }
 
 function mapPackage(row) {
-  return { ...row, price: priceLabel(row.price_amount, row.currency_code) }
+  return { ...row, price: priceLabel(row.price_amount) }
 }
 
 export async function getPackages() {
