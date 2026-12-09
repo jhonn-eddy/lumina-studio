@@ -5,6 +5,8 @@ import Footer from './components/layout/Footer.jsx'
 import BookingPage, { ClientRequestsPage, StaffRequestsPage } from './pages/BookingPage.jsx'
 import GalleryPage from './pages/GalleryPage.jsx'
 import HomePage from './pages/HomePage.jsx'
+import AccessPage from './pages/AccessPage.jsx'
+import CatalogAdminPage from './pages/CatalogAdminPage.jsx'
 
 function LensCursor() {
   const [position, setPosition] = useState({ x: -100, y: -100 })
@@ -59,10 +61,14 @@ export default function App() {
 
   if (route === '/galeria') {
     page = <GalleryPage />
+  } else if (route === '/acceder') {
+    page = <AccessPage />
   } else if (route === '/mis-solicitudes') {
     page = <ClientRequestsPage />
   } else if (route === '/agenda') {
     page = <StaffRequestsPage />
+  } else if (route === '/admin/paquetes') {
+    page = <CatalogAdminPage />
   } else if (isPackageRoute) {
     page = <BookingPage packageSlug={selectedPackage} />
   }

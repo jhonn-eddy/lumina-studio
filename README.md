@@ -10,7 +10,8 @@ src/
   main.jsx                 Punto de entrada de React
   pages/                   Páginas de inicio, galería y consulta de paquete
   components/layout/       Encabezado y pie de página compartidos
-  data/                    Catálogo estático de paquetes e imágenes
+  data/                    Galería y catálogo de respaldo
+  lib/                     Cliente Supabase y operaciones de datos
   assets/                  Recursos locales
   App.css, index.css        Estilos de aplicación y globales
 Legacy/
@@ -21,13 +22,13 @@ docs/                      Documentación técnica
 
 Las páginas activas usan navegación por hash. Los componentes en `Legacy/components/` se conservan como referencia y no se importan desde la aplicación actual.
 
-## Solicitudes de sesiones
+## Solicitudes y Supabase
 
-Los paquetes del catálogo se pueden solicitar desde `#/reservar/{slug}`. El formulario crea una solicitud pendiente. Con `VITE_API_URL`, la solicitud se envía al backend, `#/mis-solicitudes` muestra el historial del titular autenticado y `#/agenda` permite al personal autorizado confirmar o cancelar.
+El catálogo activo se lee desde Supabase cuando están configuradas las variables y aplicadas las migraciones. Las solicitudes requieren verificar el correo mediante un enlace de un solo uso. `#/mis-solicitudes` permite consultar y corregir solicitudes propias pendientes; `#/agenda` requiere los permisos de personal `requests:read` y `requests:manage` para cambiar estados.
 
-Sin backend, el formulario sigue funcionando en modo demo: guarda solicitudes en el almacenamiento local del navegador y permite verlas en `#/mis-solicitudes` en ese mismo navegador. No llegan al estudio, no se sincronizan y el correo usado no verifica identidad. La agenda requiere el backend. No uses datos reales en el modo demo.
+Configura `VITE_SUPABASE_URL` y `VITE_SUPABASE_PUBLISHABLE_KEY` en `.env.local` para desarrollo. En GitHub Pages, configura las mismas variables como Actions Repository Variables. Sin ellas, el catálogo usa contenido de respaldo y las operaciones de solicitud quedan deshabilitadas; no se guarda información en `localStorage`.
 
-Consulta [`docs/solicitudes-api.md`](docs/solicitudes-api.md) para el contrato, las variables y las comprobaciones de autorización necesarias. `VITE_API_URL` se puede configurar como variable de repositorio en GitHub Actions para que GitHub Pages conecte la API durante la compilación; nunca configures secretos o claves privadas como variables `VITE_*`.
+Consulta [`SUPABASE_SETUP.md`](SUPABASE_SETUP.md) para instalar/usar la CLI y los comandos pendientes, [`docs/supabase-integration/CHECKLIST.md`](docs/supabase-integration/CHECKLIST.md) para el estado de ejecución y [`docs/supabase-integration/ANALISIS.md`](docs/supabase-integration/ANALISIS.md) para el mapeo ER/CRUD. Nunca configures claves secretas o `service_role` en variables `VITE_*`.
 
 ## Desarrollo local
 
@@ -43,4 +44,3 @@ npm run build
 ```
 
 El workflow de GitHub Actions publica automáticamente `dist/` en GitHub Pages al subir cambios a `main`.
-

@@ -9,15 +9,15 @@ export const galleryItems = [
 
 export const packages = [
   {
-    slug: 'esencial', eyebrow: '01 · RETRATO', name: 'Esencial', price: 'Desde $150', description: 'Una sesión íntima y cuidada para retratos y momentos personales.',
+    slug: 'esencial', eyebrow: '01 · RETRATO', name: 'Esencial', price: 'Desde Bs 150', description: 'Una sesión íntima y cuidada para retratos y momentos personales.',
     features: ['1 hora de sesión', '15 fotografías editadas', 'Galería privada de entrega'],
   },
   {
-    slug: 'premium', eyebrow: '02 · EXPERIENCIA', name: 'Premium', price: 'Desde $300', description: 'Más tiempo y variedad para contar una historia completa.', featured: true,
+    slug: 'premium', eyebrow: '02 · EXPERIENCIA', name: 'Premium', price: 'Desde Bs 300', description: 'Más tiempo y variedad para contar una historia completa.', featured: true,
     features: ['2 horas de sesión', '30 fotografías editadas', 'Hasta 2 cambios de vestuario'],
   },
   {
-    slug: 'eventos', eyebrow: '03 · COBERTURA', name: 'Eventos', price: 'Desde $600', description: 'Cobertura documental para celebraciones y encuentros especiales.',
+    slug: 'eventos', eyebrow: '03 · COBERTURA', name: 'Eventos', price: 'Desde Bs 600', description: 'Cobertura documental para celebraciones y encuentros especiales.',
     features: ['Hasta 4 horas de cobertura', 'Selección completa editada', 'Entrega prioritaria en 48 horas'],
   },
 ]

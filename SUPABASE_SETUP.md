@@ -1,78 +1,77 @@
-# Supabase Cloud: configuraciÃ³n inicial
+ï»¿# Supabase Cloud: configuracion del proyecto
 
-## Entorno
+## Entorno y dependencias
 
-- Sistema: Windows 10 x64.
-- Proyecto: React 19 y JavaScript con Vite 8; gestor npm; Node.js 24.19.0 y npm 11.17.0.
-- CLI: `supabase` 3.0.0, instalada como dependencia de desarrollo (`npm install --save-dev supabase`). No se instalÃ³ ni se usÃ³ Docker.
-- SDK: `@supabase/supabase-js` 2.119.0.
+- Sistema: Windows x64; Node.js 24.19.0; npm 11.17.0. En PowerShell, usar `npm.cmd`/`npx.cmd` porque la politica bloquea `npm.ps1`.
+- Aplicacion: React 19, JavaScript, Vite 8; npm.
+- CLI: `supabase@3.0.0` en `devDependencies`; SDK `@supabase/supabase-js@2.119.0` en `dependencies`.
+- No se instalo ni ejecuto Docker.
 
-## Estado actual
+## Proyecto y estado
 
-- InicializaciÃ³n CLI: verificada; `supabase/config.toml` creado con `project_id = "react-app"`.
-- CLI local: verificada; `npx supabase --version` devuelve `3.0.0`.
-- AutenticaciÃ³n de Supabase: pendiente. No se encontrÃ³ token. La terminal administrada no puede responder a la solicitud interactiva de `supabase login` (`NonInteractiveError`); no pegues un token personal en el chat ni en Git.
-- Proyecto Cloud: no seleccionado ni vinculado. AÃºn no se pudo ejecutar satisfactoriamente `supabase projects list` porque requiere inicio de sesiÃ³n.
-- URL de Cloud y clave publicable: pendientes de seleccionar el proyecto correcto. **No se configuraron credenciales inventadas ni secretos.**
-- CompilaciÃ³n: ejecutar `npm run build` despuÃ©s de configurar los valores. El cliente exporta `supabase = null` e `isSupabaseConfigured = false` mientras no estÃ©n configurados; ningÃºn flujo de negocio estÃ¡ conectado.
+- Proyecto Cloud reutilizado: `jhonn-eddy's Project`, ref `vstyvcdlwclfmijuspsq`. No se creo un recurso duplicado.
+- Repositorio Git: `https://github.com/jhonn-eddy/lumina-studio`.
+- VÃ­nculo local verificado: `supabase/.temp/project-ref` coincide con el ref indicado; el directorio `.temp` esta ignorado por Git.
+- Autenticacion: la CLI pudo usar la sesion local el 2026-12-09. Proyecto enlazado y remoto verificado: `jhonn-eddy's Project` (`vstyvcdlwclfmijuspsq`).
+- Migracion `20261118195411_lumina_booking_and_catalog.sql`: aplicada en Cloud. `migration list --remote` confirma la misma version local/remota. Consultas SQL read-only confirmaron `public.packages`, `public.clients` y `public.session_requests`, todas con RLS activo, junto con sus politicas esperadas.
+- Antes de la migracion existia `public."JHONNgg"` con solo `id bigint` y `created_at timestamptz`; se preservo sin cambios. No es una tabla usada por esta app.
+- La consulta a `projects api-keys` devolvio HTTP 502 una vez y luego se recupero. `.env.local` se creo con la URL y la clave `sb_publishable_...` del proyecto; `git check-ignore .env.local` confirma que esta excluido de Git. La clave no se mostro en la salida.
+- Verificacion SDK/BD: lectura publica del catalogo devolvio 3 paquetes; lectura anonima de `session_requests` fue denegada con `42501`; el conteo remoto actual es `0` pedidos. La configuracion publica de Auth permite signup por email y requiere verificacion (`mailer_autoconfirm=false`). `npm.cmd run build` finalizo correctamente con Vite 8.3.3 y las variables locales.
+- Pendiente: configurar en GitHub Actions Repository Variables `VITE_SUPABASE_URL` y `VITE_SUPABASE_PUBLISHABLE_KEY` para que el sitio publicado reciba estas variables.
 
-## Para completar la autenticaciÃ³n y seleccionar el proyecto
+## Integracion ER/CRUD preparada
 
-Abre una terminal normal de PowerShell en este directorio del repositorio (`react-app`) y ejecuta:
+El PDF fuente y la correspondencia estan documentados en `docs/supabase-integration/ANALISIS.md`; el avance y los pendientes estan en `docs/supabase-integration/CHECKLIST.md`.
 
-```powershell
-npx supabase login
-npx supabase projects list
-```
+- Migracion local: `supabase/migrations/20261118195411_lumina_booking_and_catalog.sql`. Es aditiva, incluye paquetes en BOB, clientes vinculados con Auth, solicitudes, snapshots de paquetes, RLS y RPC para editar solicitudes propias o cambiar estados por personal.
+- La aplicacion usa enlace OTP por correo con PKCE. Solo un correo verificado puede crear y consultar sus solicitudes. El personal requiere claims administrados en `app_metadata`: `requests:read` para consultar; `requests:read` y `requests:manage` para confirmar/cancelar.
+- El titular puede editar fecha, tipo, telefono y mensaje solo mientras la solicitud esta pendiente. No se habilita borrado de solicitudes para conservar el historial.
+- El formulario registra consentimiento como `request-form-v1`; no se encontro un aviso de privacidad publicado en el repo. Revisarlo/publicarlo antes de usar datos personales reales.
+- La configuracion SMTP remota no se pudo inspeccionar. Verificar el proveedor de correo antes de habilitar OTP para clientes; no se activo un servicio SMTP externo ni de pago.
 
-Completa en el navegador el inicio de sesiÃ³n de Supabase, cierra la sesiÃ³n si estÃ¡s en una cuenta incorrecta y selecciona la organizaciÃ³n/proyecto que corresponde a Lumina Studio. Informa del **nombre del proyecto y su project ref** (no compartas tokens). Si ya dispones de un Personal Access Token, introdÃºcelo de forma interactiva en la terminal segura; nunca lo incluyas en el chat, los comandos guardados, archivos del repositorio ni capturas compartidas.
+## Variables necesarias
 
-Tras elegir el proyecto, ejecuta:
+- `VITE_SUPABASE_URL`: URL del proyecto Cloud.
+- `VITE_SUPABASE_PUBLISHABLE_KEY`: clave `sb_publishable_...` del mismo proyecto.
 
-```powershell
-npx supabase link --project-ref TU_PROJECT_REF
-npx supabase projects list
-npx supabase status
-```
+La plantilla esta en `.env.example`; `.env.local` ya esta configurado para este checkout. `.env.local`, `.env` y demas archivos reales estan ignorados por Git. No usar `sb_secret_...`, `service_role`, contrasenas de base de datos ni PAT en variables `VITE_*`.
 
-El enlace es solo configuraciÃ³n local; no ejecuta migraciones ni modifica la base de datos remota. No ejecutes `supabase db push`, `supabase migration up` ni comandos SQL remotos durante esta preparaciÃ³n.
+El workflow de GitHub Pages lee las variables publicas del repositorio `VITE_SUPABASE_URL` y `VITE_SUPABASE_PUBLISHABLE_KEY` mediante GitHub Actions Repository Variables. Esos valores aun deben configurarse en los ajustes del repo para futuros despliegues.
 
-## Variables de la aplicaciÃ³n
+`supabase/config.toml` ya incluye URL de retorno para GitHub Pages y Vite local. Es una modificacion local pendiente de comparar con Cloud; ejecutar `npx supabase config diff` y revisar todas las diferencias antes de `npx supabase config push`.
 
-Copia `.env.example` a `.env.local` y rellena los valores pÃºblicos del proyecto desde Supabase Dashboard â†’ Connect:
+## Siguientes pasos seguros
 
-```dotenv
-VITE_SUPABASE_URL=https://TU_PROJECT_REF.supabase.co
-VITE_SUPABASE_PUBLISHABLE_KEY=sb_publishable_...
-VITE_API_URL=https://TU_API_DE_RESERVAS
-```
-
-ObtÃ©n URL y clave publicable del **proyecto seleccionado**; no adivines, copies claves de otro proyecto ni pegues credenciales en el repositorio. Las variables `VITE_*` se compilan en el navegador y son pÃºblicas. Nunca incluyas una clave `sb_secret_...`, `service_role`, un token de acceso personal o credenciales de base de datos. `.env` y `.env.*` estÃ¡n ignorados por Git; `.env.example` queda incluido.
-
-La inicializaciÃ³n del SDK estÃ¡ centralizada en `src/lib/supabase.js`. Consume `supabase` de ese mÃ³dulo solo despuÃ©s de que `isSupabaseConfigured` sea `true`. Esta preparaciÃ³n no incorpora autenticaciÃ³n de usuarios, CRUD, tablas, migraciones ni cambios remotos. Antes de exponer datos, diseÃ±ar las polÃ­ticas RLS y revisar los permisos por recurso.
-
-El formulario usa `VITE_API_URL` cuando estÃ¡ disponible y espera un backend que implemente las rutas descritas en `docs/solicitudes-api.md`. Instalar Supabase SDK no crea esas rutas. Sin API, el modo demo guarda las solicitudes en `localStorage` del mismo navegador para que se pueda probar el envÃ­o y el historial; no sincroniza datos ni ofrece autenticaciÃ³n/agenda segura. Para producciÃ³n, implementar y desplegar un backend o sustituirlo por Supabase con persistencia, autenticaciÃ³n y polÃ­ticas RLS revisadas en un proyecto Cloud autorizado.
-
-## Archivos creados o modificados
-
-- `package.json`, `package-lock.json`: CLI en `devDependencies` y SDK en `dependencies`.
-- `supabase/config.toml`: configuraciÃ³n local inicial, todavÃ­a sin vÃ­nculo confirmado.
-- `.env.example`: nombres de variables con valores de ejemplo, sin credenciales reales.
-- `.gitignore`: protege `.env` y archivos de entorno, salvo `.env.example`.
-- `src/lib/supabase.js`: cliente centralizado, inactivo de forma segura si falta configuraciÃ³n.
-- `SUPABASE_SETUP.md`: este registro, incluidos pasos pendientes.
-
-## Comandos Ãºtiles
+La migracion remota y el cliente local ya estan configurados. Para repetir consultas de administracion, usa la CLI en una terminal donde ya iniciaste sesion (no vuelvas a enlazar el proyecto):
 
 ```powershell
-npx supabase --version
-npx supabase login
-npx supabase projects list
-npx supabase link --project-ref TU_PROJECT_REF
-npx supabase status
-npm run build
-npm run dev
+npx.cmd supabase migration list --remote
+npx.cmd supabase db push --dry-run --remote
 ```
 
-La CLI requiere iniciar sesiÃ³n y el vÃ­nculo con el proyecto Cloud necesita el project ref correcto. Las siguientes tareas operativas son completar la sesiÃ³n, escoger el proyecto, vincularlo y recuperar su URL y clave publicable para `.env.local`.
+DespuÃ©s, sin compartir el token:
 
+```powershell
+npx supabase projects list
+npx supabase projects api-keys --remote=vstyvcdlwclfmijuspsq
+npx supabase migration list --remote
+npx supabase db pull --remote
+npx supabase config diff
+npx supabase db push --dry-run --remote
+```
+
+La migracion inicial ya esta aplicada. Para migraciones futuras, revisar primero el esquema/historial remoto y el plan de cambios; aplicar solo si el dry-run muestra los cambios esperados:
+
+```powershell
+npx supabase db push --remote
+npx supabase migration list --remote
+```
+
+La clave publicable ya esta en `.env.local` local, excluido de Git. Para desplegar, aÃ±ade `VITE_SUPABASE_URL` y `VITE_SUPABASE_PUBLISHABLE_KEY` como GitHub Actions Repository Variables. Antes de aceptar pedidos reales, verifica la entrega de OTP por correo; despues prueba CRUD y aislamiento entre dos cuentas, y asigna los claims de personal solo por un canal confiable. No usar `supabase start`, `supabase status` local, `db reset` ni `db push --remote` sin revisar primero el dry-run.
+
+## Archivos principales
+
+- `supabase/migrations/20261118195411_lumina_booking_and_catalog.sql`
+- `supabase/config.toml`
+- `src/lib/supabase.js`, `src/lib/supabaseData.js`
+- `s}vÓ7¶‰ËkºwµçVvvW"6¶vW5÷F÷V6…÷WFFVEö@¢&Vf÷&RWFFRöâV&Æ–2ç6¶vW0¢f÷"V6‚&÷rW†V7WFRgVæ7F–öâ&—fFRçF÷V6…÷WFFVEöB‚“° ¦7&VFRG&–vvW"6Æ–VçG5÷F÷V6…÷WFFVEö@¢&Vf÷&RWFFRöâV&Æ–2æ6Æ–VçG0¢f÷"V6‚&÷rW†V7WFRgVæ7F–öâ&—fFRçF÷V6…÷WFFVEöB‚“° ¦7&VFR÷"&WÆ6RgVæ7F–öâ&—fFRæwV&E÷6W76–öå÷&WVW7E÷WFFR‚§&WGW&ç2G&–vvW ¦ÆæwVvRÇw7À§6V7W&—G’FVf–æW §6WB6V&6…÷F‚Òrp¦2B@¦&Vv–à¢–bæWræ–B—2F—7F–æ7Bg&öÒöÆBæ–@¢÷"æWræ6Æ–VçEö–B—2F—7F–æ7Bg&öÒöÆBæ6Æ–VçEö–@¢÷"æWrç6¶vUö–B—2F—7F–æ7Bg&öÒöÆBç6¶vUö–@¢÷"æWræ6öç6VçB—2F—7F–æ7Bg&öÒöÆBæ6öç6Vç@¢÷"æWræ6öç6VçE÷fW'6–öâ—2F—7F–æ7Bg&öÒöÆBæ6öç6VçE÷fW'6–öà¢÷"æWræ6öç6VçFVEöB—2F—7F–æ7Bg&öÒöÆBæ6öç6VçFVEö@¢÷"æWræ7&VFVEöB—2F—7F–æ7Bg&öÒöÆBæ7&VFVEöBF†Và¢&—6RW†6WF–öâtÆ÷26×÷2FR&÷–VFBÂVWFR’6öç6VçF–Ö–VçFò6öâ–æ×WF&ÆW2âp¢W6–ærW'&6öFRÒsC#Ss°¢VæB–c° ¢–bæWrç7FGW2—2F—7F–æ7Bg&öÒöÆBç7FGW2F†Và¢–bæ÷B&—fFRæ†5öÇVÖ–æ÷W&Ö—76–öâ‚w&WVW7G3¦ÖævRr¢÷"öÆBç7FGW2ÃâwVæF–ærp¢÷"æWrç7FGW2æ÷B–â‚v6öæf—&ÖVBrÂv6æ6VÆÆVBr¢÷"æWrç&WVW7FVEöFFR—2F—7F–æ7Bg&öÒöÆBç&WVW7FVEöFFP¢÷"æWrç6W76–öå÷G—R—2F—7F–æ7Bg&öÒöÆBç6W76–öå÷G—P¢÷"æWrç†öæR—2F—7F–æ7Bg&öÒöÆBç†öæP¢÷"æWræÖW76vR—2F—7F–æ7Bg&öÒöÆBæÖW76vRF†Và¢&—6RW†6WF–öâuG&ç6–6–öâFRW7FFòæòW&Ö—F–FârW6–ærW'&6öFRÒsC#Ss°¢VæB–c°¢æWrç7FGW5÷WFFVEöB£Òæ÷r‚“°¢æWrç7FGW5÷WFFVEö'’£ÒWF‚çV–B‚“°¢VÇ6P¢–bæWrç&WVW7FVEöFFR—2F—7F–æ7Bg&öÒöÆBç&WVW7FVEöFFP¢÷"æWrç6W76–öå÷G—R—2F—7F–æ7Bg&öÒöÆBç6W76–öå÷G—P¢÷"æWrç†öæR—2F—7F–æ7Bg&öÒöÆBç†öæP¢÷"æWræÖW76vR—2F—7F–æ7Bg&öÒöÆBæÖW76vRF†Và¢–bWF‚çV–B‚’—2F—7F–æ7Bg&öÒöÆBæ6Æ–VçEö–@¢÷"æ÷B&—fFRæVÖ–Åö—5÷fW&–f–VB‚¢÷"öÆBç7FGW2ÃâwVæF–ærrF†Và¢&—6RW†6WF–öâu6öÆòVÂF—GVÆ"fW&–f–6FòVVFR6÷'&Vv—"Væ6öÆ–6—GVBVæF–VçFRâp¢W6–ærW'&6öFRÒsC#Ss°¢VæB–c°¢–bæWrç&WVW7FVEöFFRÂ†æ÷r‚’BF–ÖR¦öæRtÖW&–6ôÆõ¢r“£¦FFP¢÷"†æWrç6W76–öå÷G—R—2æ÷BçVÆÂæBæWrç6W76–öå÷G—Ræ÷B–â‚t&öFrÂu&WG&FòrÂtWfVçFòrÂu&÷–V7FòVF—F÷&–ÂrÂt÷G&òr’¢÷"†æWrç†öæR—2æ÷BçVÆÂæB6†%öÆVæwF‚†æWrç†öæR’â3¢÷"6†%öÆVæwF‚‡G&–Ò†æWræÖW76vR’’æ÷B&WGvVVâæB#F†Và¢&—6RW†6WF–öâtÆ÷2FF÷26÷'&Vv–F÷2æò7V×ÆVâÆ2&VvÆ2FRÆ6öÆ–6—GVBâp¢W6–ærW'&6öFRÒs#3SBs°¢VæB–c°¢VæB–c°¢–bæWrç7FGW5÷WFFVEöB—2F—7F–æ7Bg&öÒöÆBç7FGW5÷WFFVEö@¢÷"æWrç7FGW5÷WFFVEö'’—2F—7F–æ7Bg&öÒöÆBç7FGW5÷WFFVEö'’F†Và¢&—6RW†6WF–öâtÆVF—F÷&–FVÂW7FFòW2–æ×WF&ÆR&6Æ–VçFW2ârW6–ærW'&6öFRÒsC#Ss°¢VæB–c°¢VæB–c° ¢æWrçWFFVEöB£Òæ÷r‚“°¢&WGW&âæWs°¦VæC°¢BC° §&Wfö¶RÆÂöâgVæ7F–öâ&—fFRæwV&E÷6W76–öå÷&WVW7E÷WFFR‚’g&öÒV&Æ–2ÂæöâÂWF†VçF–6FVC° ¦7&VFRG&–vvW"6W76–öå÷&WVW7G5öwV&E÷WFFP¢&Vf÷&RWFFRöâV&Æ–2ç6W76–öå÷&WVW7G0¢f÷"V6‚&÷rW†V7WFRgVæ7F–öâ&—fFRæwV&E÷6W76–öå÷&WVW7E÷WFFR‚“° ¦ÇFW"F&ÆRV&Æ–2ç6¶vW2Væ&ÆR&÷rÆWfVÂ6V7W&—G“°¦ÇFW"F&ÆRV&Æ–2æ6Æ–VçG2Væ&ÆR&÷rÆWfVÂ6V7W&—G“°¦ÇFW"F&ÆRV&Æ–2ç6W76–öå÷&WVW7G2Væ&ÆR&÷rÆWfVÂ6V7W&—G“° §&Wfö¶RÆÂöâF&ÆRV&Æ–2ç6¶vW2g&öÒæöâÂWF†VçF–6FVC°§&Wfö¶RÆÂöâF&ÆRV&Æ–2æ6Æ–VçG2g&öÒæöâÂWF†VçF–6FVC°§&Wfö¶RÆÂöâF&ÆRV&Æ–2ç6W76–öå÷&WVW7G2g&öÒæöâÂWF†VçF–6FVC° ¦w&çB6VÆV7BöâF&ÆRV&Æ–2ç6¶vW2FòæöâÂWF†VçF–6FVC°¦w&çB–ç6W'BÂWFFRÂFVÆWFRöâF&ÆRV&Æ–2ç6¶vW2FòWF†VçF–6FVC°¦w&çB6VÆV7BÂWFFR†gVÆÅöæÖR’öâF&ÆRV&Æ–2æ6Æ–VçG2FòWF†VçF–6FVC°¦w&çB6VÆV7BÂ–ç6W'BöâF&ÆRV&Æ–2ç6W76–öå÷&WVW7G2FòWF†VçF–6FVC° ¦7&VFRöÆ–7’6¶vW5÷&VEö7F—fP¢öâV&Æ–2ç6¶vW2f÷"6VÆV7BFòæöâÂWF†VçF–6FV@¢W6–ær†—5ö7F—fR“° ¦7&VFRöÆ–7’6¶vW5÷&VEö–æ7F—fUöÖævP¢öâV&Æ–2ç6¶vW2f÷"6VÆV7BFòWF†VçF–6FV@¢W6–ær‡&—fFRæ†5öÇVÖ–æ÷W&Ö—76–öâ‚v6FÆös¦ÖævRr’“° ¦7&VFRöÆ–7’6¶vW5÷&VEö†—7F÷&–6Å÷&WVW7@¢öâV&Æ–2ç6¶vW2f÷"6VÆV7BFòWF†VçF–6FV@¢W6–ær€¢W†—7G2€¢6VÆV7Bg&öÒV&Æ–2ç6W76–öå÷&WVW7G22&WVW7@¢v†W&R&WVW7Bç6¶vUö–BÒ6¶vW2æ–@¢¢“° ¦7&VFRöÆ–7’6¶vW5ö7&VFUöÖævP¢öâV&Æ–2ç6¶vW2f÷"–ç6W'BFòWF†VçF–6FV@¢v—F‚6†V6²‡&—fFRæ†5öÇVÖ–æ÷W&Ö—76–öâ‚v6FÆös¦ÖævRr’“° ¦7&VFRöÆ–7’6¶vW5÷WFFUöÖævP¢öâV&Æ–2ç6¶vW2f÷"WFFRFòWF†VçF–6FV@¢W6–ær‡&—fFRæ†5öÇVÖ–æ÷W&Ö—76–öâ‚v6FÆös¦ÖævRr’¢v—F‚6†V6²‡&—fFRæ†5öÇVÖ–æ÷W&Ö—76–öâ‚v6FÆös¦ÖævRr’“° ¦7&VFRöÆ–7’6¶vW5öFVÆWFUöÖævP¢öâV&Æ–2ç6¶vW2f÷"FVÆWFRFòWF†VçF–6FV@¢W6–ær‡&—fFRæ†5öÇVÖ–æ÷W&Ö—76–öâ‚v6FÆös¦ÖævRr’“° ¦7&VFRöÆ–7’6Æ–VçG5÷&VEö÷và¢öâV&Æ–2æ6Æ–VçG2f÷"6VÆV7BFòWF†VçF–6FV@¢W6–ær†–BÒ‡6VÆV7BWF‚çV–B‚’’æB&—fFRæVÖ–Åö—5÷fW&–f–VB‚’“° ¦7&VFRöÆ–7’6Æ–VçG5÷WFFUö÷våöæÖP¢öâV&Æ–2æ6Æ–VçG2f÷"WFFRFòWF†VçF–6FV@¢W6–ær†–BÒ‡6VÆV7BWF‚çV–B‚’’æB&—fFRæVÖ–Åö—5÷fW&–f–VB‚’¢v—F‚6†V6²†–BÒ‡6VÆV7BWF‚çV–B‚’’æB&—fFRæVÖ–Åö—5÷fW&–f–VB‚’æB6†%öÆVæwF‚†gVÆÅöæÖR’&WGvVVâæB“° ¦7&VFRöÆ–7’6W76–öå÷&WVW7G5÷&VEö÷væW%ö÷%÷7Ff`¢öâV&Æ–2ç6W76–öå÷&WVW7G2f÷"6VÆV7BFòWF†VçF–6FV@¢W6–ær€¢†6Æ–VçEö–BÒ‡6VÆV7BWF‚çV–B‚’’æB&—fFRæVÖ–Åö—5÷fW&–f–VB‚’¢÷"&—fFRæ†5öÇVÖ–æ÷W&Ö—76–öâ‚w&WVW7G3§&VBr¢“° ¦7&VFRöÆ–7’6W76–öå÷&WVW7G5ö7&VFU÷fW&–f–VEö÷væW ¢öâV&Æ–2ç6W76–öå÷&WVW7G2f÷"–ç6W'BFòWF†VçF–6FV@¢v—F‚6†V6²€¢6Æ–VçEö–BÒ‡6VÆV7BWF‚çV–B‚’¢æB&—fFRæVÖ–Åö—5÷fW&–f–VB‚¢æB7FGW2ÒwVæF–ærp¢æB6öç6VçB—2G'VP¢æB&WVW7FVEöFFRãÒ†æ÷r‚’BF–ÖR¦öæRtÖW&–6ôÆõ¢r“£¦FFP¢æBW†—7G2€¢6VÆV7Bg&öÒV&Æ–2æ6Æ–VçG226Æ–Vç@¢v†W&R6Æ–VçBæ–BÒ‡6VÆV7BWF‚çV–B‚’¢æB6†%öÆVæwF‚†6Æ–VçBægVÆÅöæÖR’&WGvVVâæB ¢¢æBW†—7G2€¢6VÆV7Bg&öÒV&Æ–2ç6¶vW226¶vP¢v†W&R6¶vRæ–BÒ6W76–öå÷&WVW7G2ç6¶vUö–@¢æB6¶vRæ—5ö7F—fP¢¢“° ¦7&VFRöÆ–7’6Æ–VçG5÷&VE÷7Ffe÷v—F…÷&WVW7@¢öâV&Æ–2æ6Æ–VçG2f÷"6VÆV7BFòWF†VçF–6FV@¢W6–ær€¢&—fFRæ†5öÇVÖ–æ÷W&Ö—76–öâ‚w&WVW7G3§&VBr¢æBW†—7G2€¢6VÆV7Bg&öÒV&Æ–2ç6W76–öå÷&WVW7G22&WVW7@¢v†W&R&WVW7Bæ6Æ–VçEö–BÒ6Æ–VçG2æ–@¢¢“° ¦7&VFR÷"&WÆ6RgVæ7F–öâV&Æ–2çWFFUö×•÷6W76–öå÷&WVW7B€¢÷&WVW7Eö–BWV–BÀ¢÷&WVW7FVEöFFRFFRÀ¢÷6W76–öå÷G—RFW‡BÀ¢÷†öæRFW‡BÀ¢öÖW76vRFW‡@¢§&WGW&ç2fö–@¦ÆæwVvRÇw7À§6V7W&—G’FVf–æW §6WB6V&6…÷F‚Òrp¦2B@¦&Vv–à¢–bWF‚çV–B‚’—2çVÆÂ÷"æ÷B&—fFRæVÖ–Åö—5÷fW&–f–VB‚’F†Và¢&—6RW†6WF–öâu6R&WV–W&RVæ6W6–öâFR6÷'&VòfW&–f–6FârW6–ærW'&6öFRÒsC#Ss°¢VæB–c°¢–b÷&WVW7FVEöFFRÂ†æ÷r‚’BF–ÖR¦öæRtÖW&–6ôÆõ¢r“£¦FFP¢÷"‡÷6W76–öå÷G—R—2æ÷BçVÆÂæB÷6W76–öå÷G—Ræ÷B–â‚t&öFrÂu&WG&FòrÂtWfVçFòrÂu&÷–V7FòVF—F÷&–ÂrÂt÷G&òr’¢÷"‡÷†öæR—2æ÷BçVÆÂæB6†%öÆVæwF‚‡÷†öæR’â3¢÷"öÖW76vR—2çVÆÀ¢÷"6†%öÆVæwF‚‡G&–Ò‡öÖW76vR’’æ÷B&WGvVVâæB#F†Và¢&—6RW†6WF–öâtÆ÷2FF÷26÷'&Vv–F÷2æò7V×ÆVâÆ2&VvÆ2FRÆ6öÆ–6—GVBârW6–ærW'&6öFRÒs#3SBs°¢VæB–c° ¢WFFRV&Æ–2ç6W76–öå÷&WVW7G22&WVW7@¢6WB&WVW7FVEöFFRÒ÷&WVW7FVEöFFRÀ¢6W76–öå÷G—RÒçVÆÆ–b‡G&–Ò‡÷6W76–öå÷G—R’Ârr’À¢†öæRÒçVÆÆ–b‡G&–Ò‡÷†öæR’Ârr’À¢ÖW76vRÒG&–Ò‡öÖW76vR¢v†W&R&WVW7Bæ–BÒ÷&WVW7Eö–@¢æB&WVW7Bæ6Æ–VçEö–BÒWF‚çV–B‚¢æB&WVW7Bç7FGW2ÒwVæF–ærs° ¢–bæ÷Bf÷VæBF†Và¢&—6RW†6WF–öâu6öÆ–6—GVB–æW†—7FVçFRòæòVF—F&ÆRârW6–ærW'&6öFRÒsC#Ss°¢VæB–c°¦VæC°¢BC° ¦7&VFR÷"&WÆ6RgVæ7F–öâV&Æ–2ç6WE÷6W76–öå÷&WVW7E÷7FGW2€¢÷&WVW7Eö–BWV–BÀ¢öæWu÷7FGW2FW‡@¢§&WGW&ç2fö–@¦ÆæwVvRÇw7À§6V7W&—G’FVf–æW §6WB6V&6…÷F‚Òrp¦2B@¦&Vv–à¢–bWF‚çV–B‚’—2çVÆÀ¢÷"æ÷B&—fFRæVÖ–Åö—5÷fW&–f–VB‚¢÷"æ÷B&—fFRæ†5öÇVÖ–æ÷W&Ö—76–öâ‚w&WVW7G3¦ÖævRr’F†Và¢&—6RW†6WF–öâu6R&WV–W&RVÂW&Ö—6ò&WVW7G3¦ÖævRârW6–ærW'&6öFRÒsC#Ss°¢VæB–c°¢–böæWu÷7FGW2æ÷B–â‚v6öæf—&ÖVBrÂv6æ6VÆÆVBr’F†Và¢&—6RW†6WF–öâtW7FFòf–æÂæòfÆ–FòârW6–ærW'&6öFRÒs#3SBs°¢VæB–c° ¢WFFRV&Æ–2ç6W76–öå÷&WVW7G22&WVW7@¢6WB7FGW2ÒöæWu÷7FGW0¢v†W&R&WVW7Bæ–BÒ÷&WVW7Eö–@¢æB&WVW7Bç7FGW2ÒwVæF–ærs° ¢–bæ÷Bf÷VæBF†Và¢&—6RW†6WF–öâu6öÆ–6—GVB–æW†—7FVçFRò–&ö6W6FârW6–ærW'&6öFRÒsC#Ss°¢VæB–c°¦VæC°¢BC° §&Wfö¶RÆÂöâgVæ7F–öâV&Æ–2çWFFUö×•÷6W76–öå÷&WVW7B‡WV–BÂFFRÂFW‡BÂFW‡BÂFW‡B’g&öÒV&Æ–2ÂæöâÂWF†VçF–6FVC°§&Wfö¶RÆÂöâgVæ7F–öâV&Æ–2ç6WE÷6W76–öå÷&WVW7E÷7FGW2‡WV–BÂFW‡B’g&öÒV&Æ–2ÂæöâÂWF†VçF–6FVC°¦w&çBW†V7WFRöâgVæ7F–öâV&Æ–2çWFFUö×•÷6W76–öå÷&WVW7B‡WV–BÂFFRÂFW‡BÂFW‡BÂFW‡B’FòWF†VçF–6FVC°¦w&çBW†V7WFRöâgVæ7F–öâV&Æ–2ç6WE÷6W76–öå÷&WVW7E÷7FGW2‡WV–BÂFW‡B’FòWF†VçF–6FVC° ¦–ç6W'B–çFòV&Æ–2ç6¶vW2‡6ÇVrÂW–V'&÷rÂæÖRÂFW67&—F–öâÂ&–6UöÖ÷VçBÂ7W'&Væ7•ö6öFRÂfVGW&W2ÂfVGW&VBÂ6÷'Eö÷&FW"§fÇVW0¢‚vW6Væ6–ÂrÂs+r$UE$DòrÂtW6Væ6–ÂrÂuVæ6W6œ;6â:ÖçF–Ö’7V–FF&&WG&F÷2’ÖöÖVçF÷2W'6öæÆW2ârÂSÂt$ô"rÂ'&•²s†÷&FR6W6œ;6ârÂsRf÷Föw&l:Ö2VF—FF2rÂtvÆW,:Ö&—fFFRVçG&VvuÒÂfÇ6RÂ’À¢‚w&VÖ—VÒrÂs"+rU…U$”Tä4”rÂu&VÖ—VÒrÂtÜ:2F–V×ò’f&–VFB&6öçF"Væ†—7F÷&–6ö×ÆWFârÂ3Ât$ô"rÂ'&•²s"†÷&2FR6W6œ;6ârÂs3f÷Föw&l:Ö2VF—FF2rÂt†7F"6Ö&–÷2FRfW7GV&–òuÒÂG'VRÂ"’À¢‚vWfVçF÷2rÂs2+r4ô$U%EU$rÂtWfVçF÷2rÂt6ö&W'GW&Fö7VÖVçFÂ&6VÆV'&6–öæW2’Væ7VVçG&÷2W7V6–ÆW2ârÂcÂt$ô"rÂ'&•²t†7FB†÷&2FR6ö&W'GW&rÂu6VÆV66œ;6â6ö×ÆWFVF—FFrÂtVçG&Vv&–÷&—F&–VâC‚†÷&2uÒÂfÇ6RÂ2¦öâ6öæfÆ–7B‡6ÇVr’Fòæ÷F†–æs°

@@ -1,6 +1,25 @@
-import { packages, galleryItems } from '../data/siteContent.js'
+import { useEffect, useState } from 'react'
+import { packages as fallbackPackages, galleryItems } from '../data/siteContent.js'
+import { getPackages } from '../lib/supabaseData.js'
+import { isSupabaseConfigured } from '../lib/supabase.js'
 
 export default function HomePage() {
+  const [packages, setPackages] = useState(fallbackPackages)
+  const [catalogError, setCatalogError] = useState('')
+
+  useEffect(() => {
+    if (!isSupabaseConfigured) return undefined
+    let active = true
+    void getPackages().then((items) => {
+      if (active) setPackages(items)
+    }).catch((error) => {
+      if (!active) return
+      setPackages([])
+      setCatalogError(error.message || 'No se pudo cargar el catálogo de Supabase.')
+    })
+    return () => { active = false }
+  }, [])
+
   return (
     <>
       <section className="hero">
@@ -53,6 +72,7 @@ export default function HomePage() {
           <h2>Una experiencia a tu medida</h2>
           <p>Elige el punto de partida para tu historia. Cada propuesta se conversa y adapta a los detalles de tu proyecto.</p>
         </div>
+        {catalogError && <p className="demo-notice" role="alert">{catalogError}</p>}
         <div className="pricing-grid">
           {packages.map((item) => (
             <article className={`price-card${item.featured ? ' price-card--featured' : ''}`} key={item.slug}>
@@ -65,6 +85,7 @@ export default function HomePage() {
             </article>
           ))}
         </div>
+        {!packages.length && !catalogError && <p className="packages-note">No hay paquetes publicados por el momento.</p>}
         <p className="packages-note">Los precios publicados son referenciales. Confirmaremos disponibilidad y condiciones antes de cualquier pago.</p>
       </section>
 
