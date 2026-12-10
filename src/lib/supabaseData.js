@@ -3,6 +3,7 @@ import { isSupabaseConfigured, supabase } from './supabase.js'
 
 const packageColumns = 'id, slug, eyebrow, name, description, price_amount, currency_code, features, featured, sort_order'
 const requestColumns = 'id, requested_date, session_type, phone, message, status, created_at, package_name_snapshot, package_price_snapshot, package_currency_snapshot, client_name_snapshot, client_email_snapshot, package:packages(id, slug, name), client:clients(id, full_name, email)'
+const localRequestsKey = 'lumina-submitted-requests'
 
 function requireSupabase() {
   if (!supabase) throw new Error('Configura VITE_SUPABASE_URL y VITE_SUPABASE_PUBLISHABLE_KEY para conectar Supabase.')
@@ -126,8 +127,36 @@ export async function createSessionRequest({ packageSlug, name, email, date, typ
     p_consent: consent,
   })
   if (error) throw error
+  try {
+    const saved = JSON.parse(window.localStorage.getItem(localRequestsKey) || '[]')
+    const requests = Array.isArray(saved) ? saved : []
+    const packageName = demoPackages.find((item) => item.slug === packageSlug)?.name ?? 'Solicitud de sesión'
+    const localRequest = {
+      id: data,
+      date,
+      packageSlug,
+      packageName,
+      type: type || null,
+      status: 'pending',
+      createdAt: new Date().toISOString(),
+      canEdit: false,
+    }
+    window.localStorage.setItem(localRequestsKey, JSON.stringify([...requests.filter((request) => request.id !== data), localRequest]))
+  } catch {
+    // The request is already saved in Supabase if browser storage is unavailable.
+  }
   return { id: data }
 }
+
+export function getLocallySubmittedRequests() {
+  try {
+    const saved = JSON.parse(window.localStorage.getItem(localRequestsKey) || '[]')
+    return Array.isArray(saved) ? saved.sort((a, b) => new Date(b.createdAt) - new Date(a.createdAt)) : []
+  } catch {
+    return []
+  }
+}
+
 export async function getSessionRequests() {
   const client = requireSupabase()
   const { data, error } = await client

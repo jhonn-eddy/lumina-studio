@@ -5,6 +5,7 @@ import {
   createSessionRequest,
   getClientProfile,
   getCurrentUser,
+  getLocallySubmittedRequests,
   getPackages,
   getPackageBySlug,
   getSessionRequests,
@@ -60,7 +61,7 @@ function RequestCard({ request, staff, canManage, onStatusChange, onUpdate, busy
       {request.message && <p className="request-card__message">{request.message}</p>}
       {request.createdAt && <p className="request-card__meta">Recibida {humanDate(request.createdAt)}</p>}
 
-      {!staff && request.status === 'pending' && !editing && (
+      {!staff && request.canEdit !== false && request.status === 'pending' && !editing && (
         <div className="request-card__actions"><button className="button button--outline" onClick={() => setEditing(true)} type="button">Corregir solicitud</button></div>
       )}
       {editing && (
@@ -79,7 +80,7 @@ function RequestCard({ request, staff, canManage, onStatusChange, onUpdate, busy
 }
 
 function RequestsPage({ staff = false }) {
-  const [requests, setRequests] = useState([])
+  const [requests, setRequests] = useState(() => staff ? [] : getLocallySubmittedRequests())
   const [user, setUser] = useState(null)
   const [error, setError] = useState('')
   const [loading, setLoading] = useState(true)
@@ -91,17 +92,19 @@ function RequestsPage({ staff = false }) {
   const loadRequests = async () => {
     setLoading(true); setError('')
     try {
+      const localRequests = staff ? [] : getLocallySubmittedRequests()
       const currentUser = await getCurrentUser()
       setUser(currentUser)
       if (!currentUser?.email_confirmed_at) {
-        setRequests([])
+        setRequests(localRequests)
         return
       }
       if (staff && !currentUser.app_metadata?.lumina_permissions?.includes('requests:read')) {
         setRequests([])
         return
       }
-      setRequests(await getSessionRequests())
+      const accountRequests = await getSessionRequests()
+      setRequests(staff ? accountRequests : [...new Map([...localRequests, ...accountRequests].map((request) => [request.id, request])).values()])
     } catch (err) {
       setError(err.message || 'No se pudo cargar el historial desde Supabase.')
     } finally {
@@ -114,12 +117,15 @@ function RequestsPage({ staff = false }) {
     let active = true
     const load = async () => {
       try {
+        const localRequests = staff ? [] : getLocallySubmittedRequests()
+        if (!staff) setRequests(localRequests)
         const currentUser = await getCurrentUser()
         if (!active) return
         setUser(currentUser)
         if (!currentUser?.email_confirmed_at) return
         if (staff && !currentUser.app_metadata?.lumina_permissions?.includes('requests:read')) return
-        const rows = await getSessionRequests()
+        const accountRequests = await getSessionRequests()
+        const rows = staff ? accountRequests : [...new Map([...localRequests, ...accountRequests].map((request) => [request.id, request])).values()]
         if (active) setRequests(rows)
       } catch (err) {
         if (active && !String(err.message).includes('Auth session missing')) setError(err.message || 'No se pudo cargar el historial desde Supabase.')
@@ -154,7 +160,8 @@ function RequestsPage({ staff = false }) {
       <p>{staff ? 'Revisa las consultas recibidas y actualiza su estado.' : 'Consulta y corrige tus solicitudes pendientes.'}</p>
       {!isSupabaseConfigured && <p className="demo-notice" role="alert">Conecta Supabase configurando las variables de entorno del proyecto.</p>}
       {error && <p className="demo-notice" role="alert">{error}</p>}
-      {isSupabaseConfigured && !user && !loading && <p className="demo-notice" role="status">Verifica tu correo para consultar solicitudes. <a href="#/acceder">Iniciar sesión</a></p>}
+      {isSupabaseConfigured && !user && !loading && requests.length === 0 && <p className="demo-notice" role="status">Verifica tu correo para consultar solicitudes. <a href="#/acceder">Iniciar sesión</a></p>}
+
       {isSupabaseConfigured && user && !user.email_confirmed_at && <p className="demo-notice" role="alert">Tu correo todavía no está verificado. <a href="#/acceder">Solicitar un enlace nuevo</a></p>}
       {staff && user && user.email_confirmed_at && !canRead && <p className="demo-notice" role="alert">Tu cuenta no tiene el permiso de personal `requests:read`.</p>}
       {staff && canRead && !canManage && user && <p className="demo-notice" role="status">Puedes consultar la agenda; tu cuenta no tiene `requests:manage` para cambiar estados.</p>}
