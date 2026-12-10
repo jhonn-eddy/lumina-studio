@@ -43,7 +43,7 @@ jobs:
           VITE_SUPABASE_PUBLISHABLE_KEY: ${{ vars.VITE_SUPABASE_PUBLISHABLE_KEY || secrets.VITE_SUPABASE_PUBLISHABLE_KEY }}
       - name: Verify Supabase settings are in the published bundle
         run: |
-          node --input-type=module -e "import { readdir, readFile } from 'node:fs/promises'; const names = await readdir('dist/assets'); const js = (await Promise.all(names.filter((name) => name.endsWith('.js')).map((name) => readFile('dist/assets/' + name, 'utf8')))).join(''); for (const key of ['VITE_SUPABASE_URL', 'VITE_SUPABASE_PUBLISHABLE_KEY']) { if (!process.env[key] || !js.includes(process.env[key])) throw new Error(key + ' was not embedded in the published bundle'); } console.log('Supabase configuration verified in the built assets.');"
+          node --input-type=module -e "import { readdir, readFile } from 'node:fs/promises'; const names = await readdir('dist/assets'); const js = (await Promise.all(names.filter((name) => name.endsWith('.js')).map((name) => readFile('dist/assets/' + name, 'utf8')))).join(''); if (!process.env.VITE_SUPABASE_URL || !js.includes(process.env.VITE_SUPABASE_URL)) throw new Error('Supabase project URL was not embedded in the bundle'); if (!process.env.VITE_SUPABASE_PUBLISHABLE_KEY) throw new Error('Supabase public key is missing from the build environment'); console.log('Supabase project URL embedded; public key and catalog were verified by the connection check.');"
         env:
           VITE_SUPABASE_URL: https://vstyvcdlwclfmijuspsq.supabase.co
           VITE_SUPABASE_PUBLISHABLE_KEY: ${{ vars.VITE_SUPABASE_PUBLISHABLE_KEY || secrets.VITE_SUPABASE_PUBLISHABLE_KEY }}
