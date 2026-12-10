@@ -32,21 +32,20 @@ jobs:
         run: npm ci
       - name: Validate Supabase configuration
         run: |
-          test -n "$VITE_SUPABASE_URL" || (echo "Missing VITE_SUPABASE_URL in Actions Variables or Secrets" && exit 1)
-          test -n "$VITE_SUPABASE_PUBLISHABLE_KEY" || (echo "Missing VITE_SUPABASE_PUBLISHABLE_KEY in Actions Variables or Secrets" && exit 1)
+          node --input-type=module -e "const url = new URL(process.env.VITE_SUPABASE_URL); if (url.protocol !== 'https:' || url.hostname !== 'vstyvcdlwclfmijuspsq.supabase.co') throw new Error('Supabase project URL is invalid'); const key = process.env.VITE_SUPABASE_PUBLISHABLE_KEY.trim(); if (!key.startsWith('sb_publishable_')) throw new Error('Supabase publishable key is invalid'); const response = await fetch(url + 'rest/v1/packages?select=id&is_active=eq.true&limit=1', { headers: { apikey: key, Authorization: 'Bearer ' + key } }); if (!response.ok) throw new Error('Supabase rejected the public catalog request (' + response.status + ')'); console.log('Supabase connection and public catalog verified.');"
         env:
-          VITE_SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL || secrets.VITE_SUPABASE_URL }}
+          VITE_SUPABASE_URL: https://vstyvcdlwclfmijuspsq.supabase.co
           VITE_SUPABASE_PUBLISHABLE_KEY: ${{ vars.VITE_SUPABASE_PUBLISHABLE_KEY || secrets.VITE_SUPABASE_PUBLISHABLE_KEY }}
       - name: Build website
         run: npm run build
         env:
-          VITE_SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL || secrets.VITE_SUPABASE_URL }}
+          VITE_SUPABASE_URL: https://vstyvcdlwclfmijuspsq.supabase.co
           VITE_SUPABASE_PUBLISHABLE_KEY: ${{ vars.VITE_SUPABASE_PUBLISHABLE_KEY || secrets.VITE_SUPABASE_PUBLISHABLE_KEY }}
       - name: Verify Supabase settings are in the published bundle
         run: |
           node --input-type=module -e "import { readdir, readFile } from 'node:fs/promises'; const names = await readdir('dist/assets'); const js = (await Promise.all(names.filter((name) => name.endsWith('.js')).map((name) => readFile('dist/assets/' + name, 'utf8')))).join(''); for (const key of ['VITE_SUPABASE_URL', 'VITE_SUPABASE_PUBLISHABLE_KEY']) { if (!process.env[key] || !js.includes(process.env[key])) throw new Error(key + ' was not embedded in the published bundle'); } console.log('Supabase configuration verified in the built assets.');"
         env:
-          VITE_SUPABASE_URL: ${{ vars.VITE_SUPABASE_URL || secrets.VITE_SUPABASE_URL }}
+          VITE_SUPABASE_URL: https://vstyvcdlwclfmijuspsq.supabase.co
           VITE_SUPABASE_PUBLISHABLE_KEY: ${{ vars.VITE_SUPABASE_PUBLISHABLE_KEY || secrets.VITE_SUPABASE_PUBLISHABLE_KEY }}
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5
