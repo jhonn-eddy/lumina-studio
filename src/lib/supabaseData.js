@@ -2,7 +2,7 @@ import { packages as demoPackages } from '../data/siteContent.js'
 import { isSupabaseConfigured, supabase } from './supabase.js'
 
 const packageColumns = 'id, slug, eyebrow, name, description, price_amount, currency_code, features, featured, sort_order'
-const requestColumns = 'id, requested_date, session_type, phone, message, status, created_at, package_name_snapshot, package_price_snapshot, package_currency_snapshot, package:packages(id, slug, name), client:clients(id, full_name, email)'
+const requestColumns = 'id, requested_date, session_type, phone, message, status, created_at, package_name_snapshot, package_price_snapshot, package_currency_snapshot, client_name_snapshot, client_email_snapshot, package:packages(id, slug, name), client:clients(id, full_name, email)'
 
 function requireSupabase() {
   if (!supabase) throw new Error('Configura VITE_SUPABASE_URL y VITE_SUPABASE_PUBLISHABLE_KEY para conectar Supabase.')
@@ -113,46 +113,21 @@ export async function signOut() {
   if (error) throw error
 }
 
-export async function createSessionRequest({ packageSlug, name, date, type, phone, message, consent }) {
+export async function createSessionRequest({ packageSlug, name, email, date, type, phone, message, consent }) {
   const client = requireSupabase()
-  const user = await getCurrentUser()
-  if (!user || !user.email_confirmed_at) throw new Error('Verifica tu correo con el enlace de acceso antes de enviar una solicitud.')
-
-  const fullName = name.trim()
-  const { data: profile, error: profileError } = await client
-    .from('clients')
-    .update({ full_name: fullName })
-    .eq('id', user.id)
-    .select('id')
-    .maybeSingle()
-  if (profileError) throw profileError
-  if (!profile) throw new Error('No se pudo guardar tu perfil verificado. Cierra sesión y vuelve a acceder.')
-
-  const { data: packageRow, error: packageError } = await client
-    .from('packages')
-    .select('id')
-    .eq('slug', packageSlug)
-    .eq('is_active', true)
-    .single()
-  if (packageError) throw packageError
-
-  const { data, error } = await client
-    .from('session_requests')
-    .insert({
-      client_id: user.id,
-      package_id: packageRow.id,
-      requested_date: date,
-      session_type: type || null,
-      phone: phone.trim() || null,
-      message: message.trim(),
-      consent,
-    })
-    .select('id')
-    .single()
+  const { data, error } = await client.rpc('create_public_session_request', {
+    p_package_slug: packageSlug,
+    p_name: name.trim(),
+    p_email: email.trim().toLowerCase(),
+    p_requested_date: date,
+    p_session_type: type || null,
+    p_phone: phone.trim() || null,
+    p_message: message.trim(),
+    p_consent: consent,
+  })
   if (error) throw error
-  return data
+  return { id: data }
 }
-
 export async function getSessionRequests() {
   const client = requireSupabase()
   const { data, error } = await client
@@ -168,8 +143,8 @@ export async function getSessionRequests() {
     packageName: request.package_name_snapshot ?? request.package?.name,
     packagePrice: request.package_price_snapshot,
     packageCurrency: request.package_currency_snapshot,
-    name: request.client?.full_name,
-    email: request.client?.email,
+    name: request.client_name_snapshot ?? request.client?.full_name,
+    email: request.client_email_snapshot ?? request.client?.email,
     phone: request.phone,
     type: request.session_type,
     message: request.message,
